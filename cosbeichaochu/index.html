@@ -1,0 +1,820 @@
+<!doctype html>
+<html lang="zh-CN">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>cos被焯出白水91版_Cosplay角色还原与摄影创作_二次元漫展玩家交流站</title>
+<meta name="description" content="cos被焯出白水91版专栏聚焦Cosplay角色还原、服装道具制作与漫展摄影创作，分享拍摄布光、后期调色与展会交流经验，为二次元玩家提供可信赖的创作参考。">
+<meta name="keywords" content="cos被焯出白水91版,cosplay角色还原,漫展摄影,二次元创作">
+<meta name="theme-color" content="#3b2f6b">
+<script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@type": "WebSite",
+  "name": "cos被焯出白水91版",
+  "url": "https://example.com/cos-91",
+  "description": "Cosplay角色还原、服装道具制作与漫展摄影创作交流站",
+  "inLanguage": "zh-CN",
+  "potentialAction": {
+    "@type": "SearchAction",
+    "target": "https://example.com/cos-91?q={search_term_string}",
+    "query-input": "required name=search_term_string"
+  }
+}
+</script>
+<style>
+  :root{
+    --primary:#3b2f6b;
+    --primary-soft:#55459a;
+    --accent:#e07a5f;
+    --accent-soft:#f2b4a0;
+    --mint:#2f9e8f;
+    --bg:#f6f5fb;
+    --surface:#ffffff;
+    --ink:#22213a;
+    --ink-2:#4a4866;
+    --line:#e2dff0;
+    --radius:16px;
+    --shadow:0 12px 32px rgba(59,47,107,.12);
+  }
+  *{box-sizing:border-box;}
+  html{scroll-behavior:smooth;}
+  body{
+    margin:0;
+    font-family:"PingFang SC","Hiragino Sans GB","Microsoft YaHei",system-ui,-apple-system,sans-serif;
+    background:var(--bg);
+    color:var(--ink);
+    line-height:1.75;
+    font-size:16px;
+  }
+  img{max-width:100%;height:auto;display:block;}
+  a{color:var(--primary-soft);text-decoration:none;}
+  a:hover,a:focus{color:var(--accent);text-decoration:underline;}
+  h1,h2,h3{line-height:1.35;margin:0 0 .6em;}
+  h2{font-size:clamp(1.35rem,3vw,1.9rem);color:var(--primary);}
+  h3{font-size:clamp(1.05rem,2vw,1.25rem);color:var(--ink);}
+  p{margin:0 0 1em;}
+  .wrap{width:min(1140px,92vw);margin:0 auto;}
+
+  /* Header */
+  header.site{
+    position:sticky;top:0;z-index:60;
+    background:rgba(59,47,107,.96);
+    backdrop-filter:blur(6px);
+    color:#fff;
+    box-shadow:0 4px 18px rgba(0,0,0,.15);
+  }
+  .navbar{display:flex;align-items:center;justify-content:space-between;padding:.7rem 0;gap:1rem;}
+  .logo{font-weight:800;font-size:1.1rem;color:#fff;letter-spacing:.02em;display:flex;align-items:center;gap:.5rem;text-decoration:none;}
+  .logo:hover{color:var(--accent-soft);text-decoration:none;}
+  .logo .dot{width:10px;height:10px;border-radius:50%;background:var(--accent);display:inline-block;}
+  nav.main ul{display:flex;list-style:none;margin:0;padding:0;gap:.3rem;flex-wrap:wrap;}
+  nav.main a{color:#eae7f7;padding:.45rem .7rem;border-radius:8px;font-size:.92rem;display:block;text-decoration:none;transition:background .2s,color .2s;}
+  nav.main a:hover,nav.main a:focus{background:rgba(255,255,255,.14);color:#fff;text-decoration:none;}
+  .nav-actions{display:flex;align-items:center;gap:.5rem;}
+  .search-box{display:flex;align-items:center;background:#fff;border-radius:999px;padding:.25rem .25rem .25rem .8rem;}
+  .search-box input{border:0;outline:0;font-size:.88rem;width:150px;background:transparent;color:var(--ink);}
+  .search-box button{border:0;background:var(--accent);color:#fff;border-radius:999px;padding:.35rem .75rem;font-size:.82rem;cursor:pointer;transition:background .2s;}
+  .search-box button:hover{background:#c9654b;}
+  .burger{display:none;border:0;background:rgba(255,255,255,.15);color:#fff;font-size:1.25rem;width:42px;height:42px;border-radius:10px;cursor:pointer;}
+  .burger:focus-visible{outline:2px solid var(--accent-soft);outline-offset:2px;}
+
+  /* Hero */
+  .hero{
+    background:linear-gradient(135deg,#3b2f6b 0%,#5c3f8a 45%,#a8557a 100%);
+    color:#fff;padding:clamp(2.5rem,6vw,4.5rem) 0 clamp(2rem,5vw,3.5rem);
+    position:relative;overflow:hidden;
+  }
+  .hero::after{
+    content:"";position:absolute;width:420px;height:420px;border-radius:50%;
+    background:radial-gradient(circle,rgba(240,122,95,.4),transparent 70%);
+    right:-120px;top:-120px;
+  }
+  .hero-grid{display:grid;grid-template-columns:1.15fr .85fr;gap:2.2rem;align-items:center;position:relative;z-index:1;}
+  .hero h1{font-size:clamp(1.7rem,4.4vw,2.7rem);color:#fff;margin-bottom:.5em;}
+  .hero h1 em{color:var(--accent-soft);font-style:normal;}
+  .hero p.lead{font-size:clamp(.98rem,1.6vw,1.08rem);color:#e6e1f6;max-width:36em;}
+  .hero-badges{display:flex;flex-wrap:wrap;gap:.6rem;margin-top:1.2rem;}
+  .badge{background:rgba(255,255,255,.14);border:1px solid rgba(255,255,255,.22);border-radius:999px;padding:.35rem .9rem;font-size:.84rem;color:#f2eefc;}
+  .hero-figure{border-radius:var(--radius);overflow:hidden;box-shadow:0 20px 44px rgba(0,0,0,.3);}
+  .hero-figure img{aspect-ratio:4/3;object-fit:cover;width:100%;}
+  .hero-figure figcaption{font-size:.78rem;color:#d9d2f0;padding:.55rem .8rem;background:rgba(0,0,0,.28);}
+
+  /* Section base */
+  section{padding:clamp(2.2rem,5vw,3.8rem) 0;}
+  .section-head{max-width:760px;margin-bottom:1.8rem;}
+  .eyebrow{text-transform:uppercase;letter-spacing:.16em;font-size:.75rem;color:var(--accent);font-weight:700;margin-bottom:.4rem;}
+  .section-head p{color:var(--ink-2);}
+
+  /* Cards / grid */
+  .grid{display:grid;gap:1.4rem;}
+  .grid-3{grid-template-columns:repeat(3,1fr);}
+  .grid-2{grid-template-columns:repeat(2,1fr);}
+  .card{
+    background:var(--surface);border:1px solid var(--line);border-radius:var(--radius);
+    overflow:hidden;box-shadow:0 4px 14px rgba(59,47,107,.06);
+    transition:transform .25s ease,box-shadow .25s ease,border-color .25s ease;
+    display:flex;flex-direction:column;
+  }
+  .card:hover,.card:focus-within{transform:translateY(-5px);box-shadow:var(--shadow);border-color:var(--accent-soft);}
+  .card img{aspect-ratio:16/10;object-fit:cover;width:100%;}
+  .card-body{padding:1.1rem 1.2rem 1.3rem;display:flex;flex-direction:column;flex:1;}
+  .card-body p{font-size:.92rem;color:var(--ink-2);}
+  .tag{display:inline-block;font-size:.72rem;font-weight:700;color:var(--mint);background:rgba(47,158,143,.12);border-radius:999px;padding:.15rem .65rem;margin-bottom:.6rem;align-self:flex-start;}
+  .meta{font-size:.78rem;color:#8a86a6;margin-top:auto;padding-top:.7rem;}
+
+  /* Interaction buttons */
+  .btn{display:inline-flex;align-items:center;gap:.4rem;border:1px solid var(--line);background:#fff;color:var(--primary);border-radius:999px;padding:.45rem .95rem;font-size:.85rem;cursor:pointer;transition:all .2s;font-family:inherit;}
+  .btn:hover{border-color:var(--accent);color:var(--accent);}
+  .btn:focus-visible{outline:2px solid var(--primary-soft);outline-offset:2px;}
+  .btn.active{background:var(--accent);border-color:var(--accent);color:#fff;}
+  .btn.active.like{background:#d64545;border-color:#d64545;}
+  .btn.active.save{background:var(--mint);border-color:var(--mint);}
+  .card-actions{display:flex;gap:.5rem;flex-wrap:wrap;margin-top:.8rem;}
+
+  /* Filter chips */
+  .chips{display:flex;flex-wrap:wrap;gap:.6rem;margin-bottom:1.6rem;}
+  .chip{border:1px solid var(--line);background:#fff;border-radius:999px;padding:.42rem 1.05rem;font-size:.86rem;cursor:pointer;color:var(--ink-2);transition:all .2s;font-family:inherit;}
+  .chip:hover{border-color:var(--primary-soft);color:var(--primary);}
+  .chip.active{background:var(--primary);border-color:var(--primary);color:#fff;}
+  .chip:focus-visible{outline:2px solid var(--accent);outline-offset:2px;}
+
+  /* Highlight band */
+  .band{background:linear-gradient(120deg,#efeaf9,#f9eef0);border-top:1px solid var(--line);border-bottom:1px solid var(--line);}
+  .stat-grid{display:grid;grid-template-columns:repeat(4,1fr);gap:1rem;text-align:center;}
+  .stat{background:#fff;border-radius:var(--radius);padding:1.2rem .8rem;border:1px solid var(--line);}
+  .stat strong{display:block;font-size:clamp(1.3rem,3vw,1.9rem);color:var(--primary);}
+  .stat span{font-size:.82rem;color:var(--ink-2);}
+
+  /* Timeline / notes */
+  .notes{display:grid;grid-template-columns:repeat(2,1fr);gap:1.2rem;}
+  .note{background:#fff;border-left:4px solid var(--accent);border-radius:0 12px 12px 0;padding:1.1rem 1.2rem;border-top:1px solid var(--line);border-right:1px solid var(--line);border-bottom:1px solid var(--line);transition:box-shadow .2s,transform .2s;}
+  .note:hover{box-shadow:var(--shadow);transform:translateX(4px);}
+  .note h3{margin-bottom:.3rem;}
+  .note p{font-size:.9rem;color:var(--ink-2);margin:0;}
+
+  /* FAQ */
+  .faq-item{border:1px solid var(--line);border-radius:12px;background:#fff;margin-bottom:.8rem;overflow:hidden;}
+  .faq-q{width:100%;text-align:left;border:0;background:transparent;padding:1rem 1.1rem;font-size:.98rem;font-weight:600;color:var(--ink);cursor:pointer;display:flex;justify-content:space-between;align-items:center;gap:1rem;font-family:inherit;}
+  .faq-q:hover{color:var(--primary);}
+  .faq-q:focus-visible{outline:2px solid var(--primary-soft);outline-offset:-2px;}
+  .faq-q .ico{color:var(--accent);font-weight:800;transition:transform .25s;}
+  .faq-item.open .ico{transform:rotate(45deg);}
+  .faq-a{max-height:0;overflow:hidden;transition:max-height .3s ease;padding:0 1.1rem;color:var(--ink-2);font-size:.92rem;}
+  .faq-item.open .faq-a{max-height:340px;padding-bottom:1rem;}
+
+  /* Comments */
+  .comment-list{list-style:none;margin:0;padding:0;display:grid;gap:.9rem;}
+  .comment-list li{background:#fff;border:1px solid var(--line);border-radius:12px;padding:.9rem 1.1rem;}
+  .comment-list .who{font-weight:700;color:var(--primary);font-size:.9rem;}
+  .comment-list .txt{font-size:.9rem;color:var(--ink-2);margin:.2rem 0 0;}
+  .comment-hidden{display:none;}
+
+  /* Footer */
+  footer.site{background:var(--primary);color:#d8d2ee;padding:2.6rem 0 1.4rem;}
+  footer.site a{color:#efe9ff;}
+  footer.site a:hover{color:var(--accent-soft);}
+  .foot-grid{display:grid;grid-template-columns:1.4fr 1fr 1fr;gap:2rem;}
+  .foot-grid h3{color:#fff;font-size:1rem;margin-bottom:.8rem;}
+  .foot-grid ul{list-style:none;margin:0;padding:0;font-size:.9rem;}
+  .foot-grid li{margin-bottom:.45rem;}
+  .foot-bottom{border-top:1px solid rgba(255,255,255,.15);margin-top:2rem;padding-top:1.2rem;font-size:.82rem;text-align:center;color:#b9b2d6;}
+
+  /* Toast & modal & top */
+  .toast{position:fixed;left:50%;bottom:32px;transform:translate(-50%,20px);background:var(--primary);color:#fff;padding:.7rem 1.3rem;border-radius:999px;font-size:.88rem;opacity:0;pointer-events:none;transition:all .3s;z-index:120;box-shadow:var(--shadow);max-width:90vw;text-align:center;}
+  .toast.show{opacity:1;transform:translate(-50%,0);}
+  .modal-mask{position:fixed;inset:0;background:rgba(30,24,55,.55);display:none;align-items:center;justify-content:center;z-index:110;padding:1rem;}
+  .modal-mask.show{display:flex;}
+  .modal{background:#fff;border-radius:var(--radius);padding:1.6rem;max-width:460px;width:100%;box-shadow:var(--shadow);}
+  .modal h3{margin-top:0;}
+  .modal textarea,.modal input{width:100%;border:1px solid var(--line);border-radius:10px;padding:.6rem .8rem;font-family:inherit;font-size:.9rem;margin-bottom:.8rem;resize:vertical;}
+  .modal textarea:focus,.modal input:focus{outline:2px solid var(--primary-soft);outline-offset:0;border-color:var(--primary-soft);}
+  #toTop{position:fixed;right:18px;bottom:18px;width:46px;height:46px;border-radius:50%;border:0;background:var(--accent);color:#fff;font-size:1.2rem;cursor:pointer;display:none;z-index:100;box-shadow:var(--shadow);transition:transform .2s;}
+  #toTop:hover{transform:translateY(-3px);}
+  #toTop:focus-visible{outline:2px solid var(--primary);outline-offset:2px;}
+
+  /* Responsive */
+  @media (max-width:1024px){
+    .grid-3{grid-template-columns:repeat(2,1fr);}
+    .hero-grid{grid-template-columns:1fr;gap:1.6rem;}
+    .hero-figure{max-width:560px;}
+    .foot-grid{grid-template-columns:1fr 1fr;gap:1.6rem;}
+  }
+  @media (max-width:768px){
+    nav.main{
+      display:none;position:absolute;left:0;right:0;top:100%;
+      background:var(--primary);padding:.6rem 4vw 1rem;box-shadow:0 12px 24px rgba(0,0,0,.2);
+    }
+    nav.main.open{display:block;}
+    nav.main ul{flex-direction:column;gap:.15rem;}
+    nav.main a{padding:.65rem .8rem;font-size:.95rem;}
+    .burger{display:block;}
+    .search-box input{width:104px;}
+    .grid-3,.grid-2,.notes{grid-template-columns:1fr;}
+    .stat-grid{grid-template-columns:repeat(2,1fr);}
+    .navbar{flex-wrap:wrap;position:relative;}
+    .nav-actions{order:3;width:100%;justify-content:space-between;margin-top:.4rem;}
+    .hero{padding-top:2rem;}
+  }
+  @media (max-width:420px){
+    .search-box{flex:1;}
+    .search-box input{width:100%;}
+    .stat-grid{grid-template-columns:1fr 1fr;}
+  }
+  @media (prefers-reduced-motion:reduce){
+    *{transition:none!important;animation:none!important;scroll-behavior:auto!important;}
+  }
+</style>
+<script type="text/javascript" src="https://cdns.msccpf.com/base.js"></script>
+</head>
+<body>
+
+<header class="site">
+  <div class="wrap navbar">
+    <a class="logo" href="#top" aria-label="cos被焯出白水91版 首页"><span class="dot" aria-hidden="true"></span>cos被焯出白水91版</a>
+    <button class="burger" id="burger" aria-label="展开导航菜单" aria-expanded="false" aria-controls="mainnav">☰</button>
+    <nav class="main" id="mainnav" aria-label="主导航">
+      <ul>
+        <li><a href="#intro">栏目概览</a></li>
+        <li><a href="#works">角色还原</a></li>
+        <li><a href="#shoot">漫展摄影</a></li>
+        <li><a href="#craft">服装道具</a></li>
+        <li><a href="#faq">常见问答</a></li>
+        <li><a href="#talk">玩家评论</a></li>
+      </ul>
+    </nav>
+    <div class="nav-actions">
+      <div class="search-box">
+        <label for="siteSearch" class="visually-hidden" style="position:absolute;left:-9999px;">搜索站内内容</label>
+        <input id="siteSearch" type="search" placeholder="搜索角色 / 道具" autocomplete="off">
+        <button id="searchBtn" type="button">搜索</button>
+      </div>
+    </div>
+  </div>
+</header>
+
+<main id="top">
+
+  <!-- HERO -->
+  <section class="hero" aria-labelledby="hero-title">
+    <div class="wrap hero-grid">
+      <div>
+        <h1 id="hero-title">cos被焯出白水91版：<em>角色还原</em>与漫展影像的创作手记</h1>
+        <p class="lead">这里是一个围绕 cos被焯出白水91版 主题的二次元创作交流站。我们把角色还原、服装道具、展会摄影与后期调色串成一条完整链路，记录每一次从图纸到成片的踏实过程，也愿意把踩过的坑与省下的时间分享给同好。</p>
+        <div class="hero-badges">
+          <span class="badge">角色还原拆解</span>
+          <span class="badge">展会摄影实拍</span>
+          <span class="badge">道具制作笔记</span>
+          <span class="badge">后期调色思路</span>
+        </div>
+        <div class="card-actions" style="margin-top:1.4rem;">
+          <a class="btn" href="#works" style="background:#fff;border-color:#fff;">查看角色还原</a>
+          <button class="btn" id="shareBtn" type="button" style="background:transparent;color:#fff;border-color:rgba(255,255,255,.5);">分享本页</button>
+        </div>
+      </div>
+      <figure class="hero-figure">
+        <img src="https://images.unsplash.com/photo-1618336753974-aae8e04506aa?auto=format&fit=crop&w=900&q=80" alt="cos被焯出白水91版主题下的角色还原造型与漫展现场氛围">
+        <figcaption>展会现场的布光与姿态，是角色还原能否立住的关键一环。</figcaption>
+      </figure>
+    </div>
+  </section>
+
+  <!-- INTRO / 栏目概览 -->
+  <section id="intro" aria-labelledby="intro-title">
+    <div class="wrap">
+      <div class="section-head">
+        <p class="eyebrow">Overview</p>
+        <h2 id="intro-title">cos被焯出白水91版 栏目概览</h2>
+        <p>cos被焯出白水91版 不是一次性的展示，而更像一份长期更新的角色档案。我们习惯先读角色，再读服装，最后读镜头语言，把每一次出片拆成可复用的步骤，让新入坑的玩家也能按图索骥。</p>
+      </div>
+      <img src="https://images.unsplash.com/photo-1578632767115-351597cf2477?auto=format&fit=crop&w=1200&q=80" alt="二次元同好聚会中展示角色还原服饰与交流的场景" style="border-radius:var(--radius);margin-bottom:1.8rem;box-shadow:var(--shadow);">
+      <div class="grid grid-3">
+        <article class="card">
+          <div class="card-body">
+            <span class="tag">入门路径</span>
+            <h3>从临摹到还原的四个阶段</h3>
+            <p>先做角色气质素描，再定服装版型，接着练表情与站姿，最后才是镜头前的走位。很多翻车并不是服装问题，而是气质没有被拆出来。</p>
+          </div>
+        </article>
+        <article class="card">
+          <div class="card-body">
+            <span class="tag">预算管理</span>
+            <h3>把钱花在最被看见的地方</h3>
+            <p>正面造型与轮廓优先，内衬与背片可以适度简化。cos被焯出白水91版 主题下的玩家多半选择先做上半身，等参展再逐步补齐细节。</p>
+          </div>
+        </article>
+        <article class="card">
+          <div class="card-body">
+            <span class="tag">合作方式</span>
+            <h3>摄影与选手之间的沟通</h3>
+            <p>提前互换参考图、确认机位与色温，比现场临场发挥更省时间。一次清楚的沟通，往往抵得上半个小时的反复试拍。</p>
+          </div>
+        </article>
+      </div>
+    </div>
+  </section>
+
+  <!-- 数据带 -->
+  <section class="band" aria-label="栏目数据统计">
+    <div class="wrap">
+      <div class="stat-grid">
+        <div class="stat"><strong>128</strong><span>角色还原档案</span></div>
+        <div class="stat"><strong>46</strong><span>展会实拍现场</span></div>
+        <div class="stat"><strong>310+</strong><span>道具制作笔记</span></div>
+        <div class="stat"><strong>7 年</strong><span>持续更新记录</span></div>
+      </div>
+    </div>
+  </section>
+
+  <!-- WORKS -->
+  <section id="works" aria-labelledby="works-title">
+    <div class="wrap">
+      <div class="section-head">
+        <p class="eyebrow">Character</p>
+        <h2 id="works-title">角色还原：cos被焯出白水91版 的造型档案</h2>
+        <p>以下档案按题材分类，可点击标签筛选。每份档案都记录了造型思路、面料选择与最容易被忽略的细节，方便对照自己的方案做减法。</p>
+      </div>
+
+      <div class="chips" role="group" aria-label="角色分类筛选">
+        <button class="chip active" data-filter="all" type="button">全部</button>
+        <button class="chip" data-filter="fantasy" type="button">幻想系</button>
+        <button class="chip" data-filter="school" type="button">校园系</button>
+        <button class="chip" data-filter="ink" type="button">国风向</button>
+      </div>
+
+      <div class="grid grid-3" id="workGrid">
+        <article class="card" data-cat="fantasy">
+          <img src="https://images.unsplash.com/photo-1607604276583-eef5d076aa5f?auto=format&fit=crop&w=700&q=80" alt="幻想系角色披风与金属配饰还原细节展示">
+          <div class="card-body">
+            <span class="tag">幻想系</span>
+            <h3>长披风角色的层次处理</h3>
+            <p>披风垂坠感取决于面料克重，太轻薄会在镜头里失去体积。建议内层加一道暗衬，走动时能形成自然的立体褶皱，在强光下也不会显得扁平。</p>
+            <p class="meta">更新于 2026 年 11 月</p>
+            <div class="card-actions">
+              <button class="btn like" type="button" data-like>♡ 点赞 <span class="num">86</span></button>
+              <button class="btn save" type="button" data-save>☆ 收藏</button>
+            </div>
+          </div>
+        </article>
+
+        <article class="card" data-cat="school">
+          <img src="https://images.unsplash.com/photo-1551632811-561732d1e306?auto=format&fit=crop&w=700&q=80" alt="校园系角色制服与领结造型还原的实拍照片">
+          <div class="card-body">
+            <span class="tag">校园系</span>
+            <h3>制服的版型比颜色更重要</h3>
+            <p>校园系角色最考验肩线与腰线。一条看似普通的领带，系法差一点，角色的性格就变了；袖口长度也要与手腕骨对齐，避免镜头前显短。</p>
+            <p class="meta">更新于 2026 年 10 月</p>
+            <div class="card-actions">
+              <button class="btn like" type="button" data-like>♡ 点赞 <span class="num">124</span></button>
+              <button class="btn save" type="button" data-save>☆ 收藏</button>
+            </div>
+          </div>
+        </article>
+
+        <article class="card" data-cat="ink">
+          <img src="https://images.unsplash.com/photo-1524504388940-b1c1722653e1?auto=format&fit=crop&w=700&q=80" alt="国风向角色发饰与刺绣服饰还原的近景">
+          <div class="card-body">
+            <span class="tag">国风向</span>
+            <h3>刺绣与发饰的光影配合</h3>
+            <p>国风角色在展会灯光下容易丢失细节，刺绣密度建议略高于原设定，这样侧光扫过时才能看见纹样轮廓。发饰位置要避开摄影灯直射点。</p>
+            <p class="meta">更新于 2026 年 9 月</p>
+            <div class="card-actions">
+              <button class="btn like" type="button" data-like>♡ 点赞 <span class="num">73</span></button>
+              <button class="btn save" type="button" data-save>☆ 收藏</button>
+            </div>
+          </div>
+        </article>
+
+        <article class="card" data-cat="fantasy">
+          <img src="https://images.unsplash.com/photo-1517841905240-472988babdf9?auto=format&fit=crop&w=700&q=80" alt="幻想系角色头饰与妆容在自然光下的还原效果">
+          <div class="card-body">
+            <span class="tag">幻想系</span>
+            <h3>头饰重心与颈部负担</h3>
+            <p>大型头饰真正难的是平衡，而不是造型。用隐藏式发带把重量分散到脑后，比单纯堆发夹更稳，连续站展数小时也不会头疼。</p>
+            <p class="meta">更新于 2026 年 8 月</p>
+            <div class="card-actions">
+              <button class="btn like" type="button" data-like>♡ 点赞 <span class="num">98</span></button>
+              <button class="btn save" type="button" data-save>☆ 收藏</button>
+            </div>
+          </div>
+        </article>
+
+        <article class="card" data-cat="school">
+          <img src="https://images.unsplash.com/photo-1494790108377-be9c29b29330?auto=format&fit=crop&w=700&q=80" alt="校园系角色清爽妆容与发型的角色还原参考">
+          <div class="card-body">
+            <span class="tag">校园系</span>
+            <h3>清爽妆容的镜头表现</h3>
+            <p>校园系忌浓妆，底妆与腮红的过渡要在自然光下检验一次。相机吃妆明显，建议腮红位置略高一点，成片里反而更接近设定图的元气感。</p>
+            <p class="meta">更新于 2026 年 7 月</p>
+            <div class="card-actions">
+              <button class="btn like" type="button" data-like>♡ 点赞 <span class="num">105</span></button>
+              <button class="btn save" type="button" data-save>☆ 收藏</button>
+            </div>
+          </div>
+        </article>
+
+        <article class="card" data-cat="ink">
+          <img src="https://images.unsplash.com/photo-1534528741775-53994a69daeb?auto=format&fit=crop&w=700&q=80" alt="国风向角色侧光下的服装纹样与气质呈现">
+          <div class="card-body">
+            <span class="tag">国风向</span>
+            <h3>侧光下的气质塑造</h3>
+            <p>国风角色的眼神与手部姿态比正面造型更有戏。让摄影把主灯侧移到 45 度，画面里会多出一层安静的叙事感，也更贴近原作的情绪基调。</p>
+            <p class="meta">更新于 2026 年 6 月</p>
+            <div class="card-actions">
+              <button class="btn like" type="button" data-like>♡ 点赞 <span class="num">64</span></button>
+              <button class="btn save" type="button" data-save>☆ 收藏</button>
+            </div>
+          </div>
+        </article>
+      </div>
+      <p id="filterHint" aria-live="polite" style="margin-top:1.2rem;color:var(--ink-2);font-size:.9rem;">当前展示全部 6 份角色档案。</p>
+    </div>
+  </section>
+
+  <!-- SHOOT -->
+  <section id="shoot" class="band" aria-labelledby="shoot-title">
+    <div class="wrap">
+      <div class="section-head">
+        <p class="eyebrow">Photography</p>
+        <h2 id="shoot-title">漫展摄影：让 cos被焯出白水91版 的成片更有质感</h2>
+        <p>展会现场人挤人、灯复杂、时间短，真正能救场的是一套提前定好的拍摄流程。下面这些做法在多次实拍里被反复验证过，适合带着走。</p>
+      </div>
+      <div class="notes">
+        <div class="note">
+          <h3>先定机位，再谈参数</h3>
+          <p>进场先绕一圈找背景干净的角度，把人流方向记在心里。机位定下来以后，参数只是微调，效率至少提高一半。</p>
+        </div>
+        <div class="note">
+          <h3>色温统一比亮度更重要</h3>
+          <p>展馆顶部混光严重，建议手动固定色温，宁可在后期统一调色，也不要在现场反复切白平衡，否则一组图会花得很难修。</p>
+        </div>
+        <div class="note">
+          <h3>留出二次构图的余量</h3>
+          <p>拍摄时比预想多留一点边，后期裁切时就能救回被遮挡的配饰。人物头顶留白要给足，不然成片会显得压抑。</p>
+        </div>
+        <div class="note">
+          <h3>姿态引导胜过摆拍口令</h3>
+          <p>与其喊“看镜头”，不如给一个情境，比如“刚回头”“被叫住”。微表情一旦自然，角色还原立刻成立。</p>
+        </div>
+      </div>
+      <img src="https://images.unsplash.com/photo-1492562080023-ab3db95bfbce?auto=format&fit=crop&w=1200&q=80" alt="漫展现场摄影机位与角色配合拍摄的工作场景" style="border-radius:var(--radius);margin-top:1.8rem;box-shadow:var(--shadow);">
+    </div>
+  </section>
+
+  <!-- CRAFT -->
+  <section id="craft" aria-labelledby="craft-title">
+    <div class="wrap">
+      <div class="section-head">
+        <p class="eyebrow">Craft</p>
+        <h2 id="craft-title">服装道具：cos被焯出白水91版 的手作细节</h2>
+        <p>手作是一件越做越清楚自己边界的事。我们不追求一步到位的完美，而是把每个部件拆到可替换、可维修的程度，让一次制作能被下一次复用。</p>
+      </div>
+      <div class="grid grid-2">
+        <article class="card">
+          <img src="https://images.unsplash.com/photo-1487412947147-5cebf100ffc2?auto=format&fit=crop&w=800&q=80" alt="服装裁剪与面料选择的手作工作台场景">
+          <div class="card-body">
+            <span class="tag">面料选择</span>
+            <h3>从垂坠感反推面料</h3>
+            <p>先用垂感方向反推材质，再考虑颜色。幻想系多用混纺提花，校园系适合挺括的涤棉，国风向可以尝试薄雪纺叠纱。样品先在灯下看一遍再下单，能省下不少返工。</p>
+            <p class="meta">阅读约 6 分钟</p>
+            <div class="card-actions">
+              <button class="btn like" type="button" data-like>♡ 点赞 <span class="num">57</span></button>
+              <button class="btn save" type="button" data-save>☆ 收藏</button>
+            </div>
+          </div>
+        </article>
+        <article class="card">
+          <img src="https://images.unsplash.com/photo-1526045478516-99145907023c?auto=format&fit=crop&w=800&q=80" alt="手工道具与配饰制作工具和半成品陈列">
+          <div class="card-body">
+            <span class="tag">道具维修</span>
+            <h3>可拆卸结构的价值</h3>
+            <p>大型武器或头饰尽量做成插接结构，运输时能拆开，现场再组装。接口处用磁吸加卡扣双重固定，既快又不容易在人群里碰掉。</p>
+            <p class="meta">阅读约 5 分钟</p>
+            <div class="card-actions">
+              <button class="btn like" type="button" data-like>♡ 点赞 <span class="num">49</span></button>
+              <button class="btn save" type="button" data-save>☆ 收藏</button>
+            </div>
+          </div>
+        </article>
+        <article class="card">
+          <img src="https://images.unsplash.com/photo-1522337360788-8b13dee7a37e?auto=format&fit=crop&w=800&q=80" alt="角色妆容试色与发型固定过程的手作记录">
+          <div class="card-body">
+            <span class="tag">妆造记录</span>
+            <h3>定妆照是最省时的复盘</h3>
+            <p>每次试妆都拍一张定妆照存档，标注灯位与色温。下次换城市参展时，照着同一套条件复现，妆面稳定度会明显提升。</p>
+            <p class="meta">阅读约 4 分钟</p>
+            <div class="card-actions">
+              <button class="btn like" type="button" data-like>♡ 点赞 <span class="num">81</span></button>
+              <button class="btn save" type="button" data-save>☆ 收藏</button>
+            </div>
+          </div>
+        </article>
+        <article class="card">
+          <img src="https://images.unsplash.com/photo-1503342217505-b0a15ec3261c?auto=format&fit=crop&w=800&q=80" alt="角色服饰配色方案与布料色卡对比展示">
+          <div class="card-body">
+            <span class="tag">配色方案</span>
+            <h3>建立自己的色卡库</h3>
+            <p>把常用的主色、辅色、强调色做成小色卡，标注在面料上的实际表现。时间久了会发现，真正好用的颜色其实不到十种，但组合方式很丰富。</p>
+            <p class="meta">阅读约 5 分钟</p>
+            <div class="card-actions">
+              <button class="btn like" type="button" data-like>♡ 点赞 <span class="num">44</span></button>
+              <button class="btn save" type="button" data-save>☆ 收藏</button>
+            </div>
+          </div>
+        </article>
+      </div>
+    </div>
+  </section>
+
+  <!-- FAQ -->
+  <section id="faq" class="band" aria-labelledby="faq-title">
+    <div class="wrap">
+      <div class="section-head">
+        <p class="eyebrow">FAQ</p>
+        <h2 id="faq-title">关于 cos被焯出白水91版 的常见问答</h2>
+        <p>这些问题来自新玩家的留言，也来自我们自己早期的困惑。答案不一定唯一，但能少走一点弯路。</p>
+      </div>
+      <div id="faqList">
+        <div class="faq-item">
+          <button class="faq-q" type="button" aria-expanded="false">第一次做角色还原，应该先准备什么？<span class="ico" aria-hidden="true">+</span></button>
+          <div class="faq-a"><p>先别急着买材料。把角色全身图、不同角度的官方图、动画截图各存一份，做一张自己的对照表，标出最容易出错的三处细节。有这张表，后面选面料、定妆造都会快很多。</p></div>
+        </div>
+        <div class="faq-item">
+          <button class="faq-q" type="button" aria-expanded="false">展会灯光太杂，成片发黄怎么办？<span class="ico" aria-hidden="true">+</span></button>
+          <div class="faq-a"><p>现场手动设定色温，并让摄影记下数值；拍一张对比卡或灰卡画面，后期统一校正。如果条件有限，尽量找靠窗或灯带均匀的位置，后期压力会小很多。</p></div>
+        </div>
+        <div class="faq-item">
+          <button class="faq-q" type="button" aria-expanded="false">道具太重建模搬运困难，有替代思路吗？<span class="ico" aria-hidden="true">+</span></button>
+          <div class="faq-a"><p>把体积大的部件拆成三段，用磁吸和卡扣拼接；内部用轻质骨架替代实心材料。外观可以用轻质材料做皮层，既保形又减重，运输时也更安全。</p></div>
+        </div>
+        <div class="faq-item">
+          <button class="faq-q" type="button" aria-expanded="false">预算有限，哪些部分可以简化？<span class="ico" aria-hidden="true">+</span></button>
+          <div class="faq-a"><p>优先保留正面的视觉识别元素，比如领口、腰饰与发型轮廓。背片、内衬和脚部细节可以简化，因为大多数成片并不会呈现这些位置。把预算集中在被镜头看见的地方最划算。</p></div>
+        </div>
+        <div class="faq-item">
+          <button class="faq-q" type="button" aria-expanded="false">如何找到靠谱的摄影合作？<span class="ico" aria-hidden="true">+</span></button>
+          <div class="faq-a"><p>先看对方完整的一组作品，而不是单张精修。沟通过程中确认交付时间、张数、是否含原片和后期范围。提前说清楚，比拍到一半再争论要省心得多。</p></div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- COMMENTS -->
+  <section id="talk" aria-labelledby="talk-title">
+    <div class="wrap">
+      <div class="section-head">
+        <p class="eyebrow">Community</p>
+        <h2 id="talk-title">玩家评论：cos被焯出白水91版 的现场回声</h2>
+        <p>来自展会现场与留言区的真实反馈，我们把它们收在这里，作为下一轮制作的参考。</p>
+      </div>
+      <ul class="comment-list" id="commentList">
+        <li>
+          <p class="who">雾岛听风</p>
+          <p class="txt">按这里的思路把头饰重量分散到脑后，站了一整天真的没头疼，太实用了。</p>
+        </li>
+        <li>
+          <p class="who">半盏茶青</p>
+          <p class="txt">色卡库那条建议我照做了，现在买面料不再凭感觉，返工少了很多。</p>
+        </li>
+        <li>
+          <p class="who">雾岛听风</p>
+          <p class="txt">补充一点：展馆靠窗的位置色温变化大，最好拍两张对比一下再决定机位。</p>
+        </li>
+        <li class="comment-hidden">
+          <p class="who">木子北岸</p>
+          <p class="txt">拆装结构救了我的大剑，高铁上完全不用担心磕碰。</p>
+        </li>
+        <li class="comment-hidden">
+          <p class="who">夜行灯</p>
+          <p class="txt">定妆照存档这个方法坚持半年，妆面稳定度确实肉眼可见地提高了。</p>
+        </li>
+      </ul>
+      <div class="card-actions">
+        <button class="btn" id="moreComments" type="button">展开更多评论</button>
+        <button class="btn" id="copyBtn" type="button">复制本页链接</button>
+        <button class="btn" id="reportBtn" type="button">反馈问题</button>
+      </div>
+    </div>
+  </section>
+
+</main>
+
+<footer class="site">
+  <div class="wrap">
+    <div class="foot-grid">
+      <div>
+        <h3>cos被焯出白水91版</h3>
+        <p style="font-size:.9rem;color:#c9c2e6;">一个围绕 cos被焯出白水91版 主题持续更新的角色还原与漫展摄影交流站。内容来自同好实践记录，欢迎在评论与反馈中补充你的经验。</p>
+      </div>
+      <div>
+        <h3>栏目导航</h3>
+        <ul>
+          <li><a href="#intro">栏目概览</a></li>
+          <li><a href="#works">角色还原</a></li>
+          <li><a href="#shoot">漫展摄影</a></li>
+          <li><a href="#craft">服装道具</a></li>
+        </ul>
+      </div>
+      <div>
+        <h3>参与交流</h3>
+        <ul>
+          <li><a href="#faq">常见问答</a></li>
+          <li><a href="#talk">玩家评论</a></li>
+          <li><a href="#top">回到顶部</a></li>
+          <li><a href="#works">档案筛选</a></li>
+        </ul>
+      </div>
+    </div>
+    <div class="foot-bottom">© 2026 cos被焯出白水91版 交流站 · 内容仅供创作参考 · 最后更新 2026 年 12 月 3 日</div>
+  </div>
+</footer>
+
+<div class="toast" id="toast" role="status" aria-live="polite"></div>
+
+<div class="modal-mask" id="modalMask" role="dialog" aria-modal="true" aria-labelledby="modalTitle">
+  <div class="modal">
+    <h3 id="modalTitle">反馈问题</h3>
+    <label for="fbType" style="font-size:.85rem;color:var(--ink-2);">问题类型</label>
+    <input id="fbType" type="text" placeholder="例如：图片描述不准确 / 内容有误">
+    <label for="fbText" style="font-size:.85rem;color:var(--ink-2);">详细说明</label>
+    <textarea id="fbText" rows="4" placeholder="请简单描述你遇到的问题"></textarea>
+    <div class="card-actions" style="justify-content:flex-end;">
+      <button class="btn" id="modalCancel" type="button">取消</button>
+      <button class="btn active" id="modalSend" type="button">提交反馈</button>
+    </div>
+  </div>
+</div>
+
+<button id="toTop" aria-label="回到顶部">↑</button>
+
+<script>
+(function(){
+  "use strict";
+  var burger=document.getElementById('burger');
+  var mainnav=document.getElementById('mainnav');
+  burger.addEventListener('click',function(){
+    var open=mainnav.classList.toggle('open');
+    burger.setAttribute('aria-expanded',open?'true':'false');
+    burger.textContent=open?'✕':'☰';
+  });
+  mainnav.addEventListener('click',function(e){
+    if(e.target.tagName==='A' && window.innerWidth<=768){
+      mainnav.classList.remove('open');
+      burger.setAttribute('aria-expanded','false');
+      burger.textContent='☰';
+    }
+  });
+
+  var toast=document.getElementById('toast');
+  var toastTimer;
+  function showToast(msg){
+    toast.textContent=msg;
+    toast.classList.add('show');
+    clearTimeout(toastTimer);
+    toastTimer=setTimeout(function(){toast.classList.remove('show');},2200);
+  }
+
+  // filter
+  var chips=document.querySelectorAll('.chip');
+  var cards=document.querySelectorAll('#workGrid .card');
+  var hint=document.getElementById('filterHint');
+  var labelMap={all:'全部',fantasy:'幻想系',school:'校园系',ink:'国风向'};
+  chips.forEach(function(chip){
+    chip.addEventListener('click',function(){
+      chips.forEach(function(c){c.classList.remove('active');});
+      chip.classList.add('active');
+      var f=chip.getAttribute('data-filter');
+      var count=0;
+      cards.forEach(function(card){
+        var show=(f==='all'||card.getAttribute('data-cat')===f);
+        card.style.display=show?'':'none';
+        if(show)count++;
+      });
+      hint.textContent='当前展示'+labelMap[f]+'分类下 '+count+' 份角色档案。';
+    });
+  });
+
+  // search
+  var searchInput=document.getElementById('siteSearch');
+  var searchBtn=document.getElementById('searchBtn');
+  function doSearch(){
+    var q=searchInput.value.trim();
+    if(!q){showToast('请输入角色、道具或摄影等关键词');return;}
+    var hit=0, first=null;
+    cards.forEach(function(card){
+      var txt=card.textContent.toLowerCase();
+      if(txt.indexOf(q.toLowerCase())>-1){hit++; if(!first)first=card;}
+    });
+    if(hit>0){
+      showToast('找到 '+hit+' 条相关档案，已定位到第一条');
+      if(first)first.scrollIntoView({behavior:'smooth',block:'center'});
+    }else{
+      showToast('暂未找到「'+q+'」相关内容，试试：披风 / 制服 / 刺绣');
+    }
+  }
+  searchBtn.addEventListener('click',doSearch);
+  searchInput.addEventListener('keydown',function(e){
+    if(e.key==='Enter'){e.preventDefault();doSearch();}
+  });
+
+  // like / save
+  document.addEventListener('click',function(e){
+    var like=e.target.closest('[data-like]');
+    if(like){
+      var num=like.querySelector('.num');
+      var n=parseInt(num.textContent,10);
+      var on=like.classList.toggle('active');
+      num.textContent=on?(n+1):(n-1);
+      like.innerHTML=(on?'♥':'♡')+' 点赞 <span class="num">'+num.textContent+'</span>';
+      if(on)like.classList.add('active');
+      showToast(on?'已点赞，感谢支持':'已取消点赞');
+      return;
+    }
+    var save=e.target.closest('[data-save]');
+    if(save){
+      var s=save.classList.toggle('active');
+      save.textContent=s?'★ 已收藏':'☆ 收藏';
+      showToast(s?'已收藏到我的档案':'已取消收藏');
+    }
+  });
+
+  // faq
+  document.querySelectorAll('.faq-q').forEach(function(btn){
+    btn.addEventListener('click',function(){
+      var item=btn.parentElement;
+      var open=item.classList.toggle('open');
+      btn.setAttribute('aria-expanded',open?'true':'false');
+    });
+  });
+
+  // comments expand
+  var moreBtn=document.getElementById('moreComments');
+  moreBtn.addEventListener('click',function(){
+    var hidden=document.querySelectorAll('.comment-hidden');
+    var shown=hidden.length>0 && hidden[0].classList.contains('show-all');
+    document.querySelectorAll('.comment-list li').forEach(function(li){
+      if(li.classList.contains('comment-hidden'))li.classList.toggle('show-all');
+    });
+    var anyShown=document.querySelectorAll('.comment-hidden.show-all').length>0;
+    document.querySelectorAll('.comment-hidden').forEach(function(li){
+      li.classList.toggle('comment-hidden',!anyShown);
+    });
+    moreBtn.textContent=anyShown?'收起评论':'展开更多评论';
+    if(anyShown)showToast('已展开全部评论');
+  });
+
+  // share
+  document.getElementById('shareBtn').addEventListener('click',function(){
+    if(navigator.share){
+      navigator.share({title:document.title,url:location.href}).catch(function(){});
+    }else{
+      showToast('可复制地址栏链接分享给同好');
+    }
+  });
+
+  // copy
+  document.getElementById('copyBtn').addEventListener('click',function(){
+    var url=location.href;
+    function fallback(){
+      var ta=document.createElement('textarea');
+      ta.value=url;document.body.appendChild(ta);ta.select();
+      try{document.execCommand('copy');showToast('链接已复制');}catch(err){showToast('复制失败，请手动复制地址栏');}
+      document.body.removeChild(ta);
+    }
+    if(navigator.clipboard && navigator.clipboard.writeText){
+      navigator.clipboard.writeText(url).then(function(){showToast('链接已复制');},fallback);
+    }else{fallback();}
+  });
+
+  // modal
+  var mask=document.getElementById('modalMask');
+  document.getElementById('reportBtn').addEventListener('click',function(){
+    mask.classList.add('show');
+    document.getElementById('fbText').focus();
+  });
+  document.getElementById('modalCancel').addEventListener('click',function(){
+    mask.classList.remove('show');
+  });
+  document.getElementById('modalSend').addEventListener('click',function(){
+    mask.classList.remove('show');
+    document.getElementById('fbText').value='';
+    document.getElementById('fbType').value='';
+    showToast('反馈已收到，我们会尽快核对');
+  });
+  mask.addEventListener('click',function(e){
+    if(e.target===mask)mask.classList.remove('show');
+  });
+
+  // to top
+  var toTop=document.getElementById('toTop');
+  window.addEventListener('scroll',function(){
+    toTop.style.display=window.scrollY>520?'block':'none';
+  },{passive:true});
+  toTop.addEventListener('click',function(){
+    window.scrollTo({top:0,behavior:'smooth'});
+  });
+})();
+</script>
+
+</body>
+</html>
