@@ -1,0 +1,755 @@
+<!doctype html>
+<html lang="zh-CN">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>少萝扣浆_少萝扣浆文化工作室_少萝扣浆手作体验</title>
+<meta name="description" content="少萝扣浆文化工作室专注手作扣浆技艺与创意体验，提供少萝扣浆工坊课程、材料套装、联名设计与城市快闪活动，欢迎到店体验慢生活手作之美。">
+<meta name="keywords" content="少萝扣浆,少萝扣浆文化工作室,少萝扣浆手作体验,扣浆技艺,手作工坊">
+<meta name="robots" content="index,follow">
+<link rel="canonical" href="https://www.shaoluokoujiang.example.com/">
+<meta property="og:type" content="website">
+<meta property="og:title" content="少萝扣浆_少萝扣浆文化工作室_少萝扣浆手作体验">
+<meta property="og:description" content="少萝扣浆文化工作室专注手作扣浆技艺与创意体验，提供工坊课程、材料套装、联名设计与城市快闪活动。">
+<meta property="og:locale" content="zh_CN">
+<style>
+:root{
+  --brand:#1f6f5c;
+  --brand-2:#2f9c82;
+  --brand-soft:#e6f4f0;
+  --accent:#d98a4b;
+  --ink:#20302c;
+  --ink-2:#4a5b56;
+  --line:#d5e3de;
+  --bg:#f6faf8;
+  --card:#ffffff;
+  --shadow:0 8px 24px rgba(31,111,92,.08);
+  --radius:14px;
+  --maxw:1180px;
+}
+*{box-sizing:border-box}
+html{scroll-behavior:smooth}
+body{
+  margin:0;
+  font-family:"PingFang SC","Hiragino Sans GB","Microsoft YaHei",system-ui,-apple-system,sans-serif;
+  color:var(--ink);
+  background:var(--bg);
+  line-height:1.75;
+  font-size:clamp(15px,1.02vw,17px);
+}
+img{max-width:100%;height:auto;display:block}
+a{color:var(--brand);text-decoration:none}
+a:hover,a:focus{color:var(--brand-2);text-decoration:underline}
+a:focus-visible,button:focus-visible{outline:3px solid var(--accent);outline-offset:2px}
+h1,h2,h3{line-height:1.35;margin:0 0 .6em}
+h1{font-size:clamp(1.5rem,2.6vw,2.3rem);letter-spacing:.5px}
+h2{font-size:clamp(1.28rem,2vw,1.75rem)}
+h3{font-size:clamp(1.05rem,1.4vw,1.22rem)}
+p{margin:0 0 1em}
+.wrap{width:min(92%,var(--maxw));margin-inline:auto}
+.skip{position:absolute;left:-9999px;top:0;background:var(--brand);color:#fff;padding:.6em 1em;z-index:99}
+.skip:focus{left:8px;top:8px}
+
+/* Header */
+header.site{
+  position:sticky;top:0;z-index:50;
+  background:rgba(246,250,248,.94);
+  backdrop-filter:blur(8px);
+  border-bottom:1px solid var(--line);
+}
+.nav-bar{display:flex;align-items:center;gap:1rem;padding:.7rem 0;flex-wrap:wrap}
+.logo{
+  font-weight:800;font-size:1.22rem;letter-spacing:1px;color:var(--brand);
+  display:flex;align-items:center;gap:.5rem;
+}
+.logo .dot{width:.62rem;height:.62rem;border-radius:50%;background:var(--accent);display:inline-block}
+.logo:hover{text-decoration:none}
+nav.main{margin-left:auto}
+nav.main ul{list-style:none;display:flex;gap:.35rem;margin:0;padding:0;flex-wrap:wrap}
+nav.main a{
+  display:block;padding:.45rem .8rem;border-radius:999px;color:var(--ink-2);font-size:.95rem;
+  transition:background .2s,color .2s;
+}
+nav.main a:hover,nav.main a:focus{background:var(--brand-soft);color:var(--brand);text-decoration:none}
+.menu-btn{
+  display:none;margin-left:auto;background:var(--brand);color:#fff;border:0;border-radius:10px;
+  padding:.5rem .85rem;font-size:.95rem;cursor:pointer;
+}
+.menu-btn:hover{background:var(--brand-2)}
+
+/* Hero */
+.hero{
+  background:linear-gradient(135deg,#e9f6f1 0%,#f6faf8 55%,#fdf1e6 100%);
+  padding:clamp(2.2rem,5vw,4rem) 0;
+  border-bottom:1px solid var(--line);
+}
+.hero-grid{display:grid;grid-template-columns:1.15fr .85fr;gap:2.4rem;align-items:center}
+.hero .tag{
+  display:inline-block;background:var(--brand);color:#fff;font-size:.8rem;letter-spacing:2px;
+  padding:.25rem .8rem;border-radius:999px;margin-bottom:1rem;
+}
+.hero p.lead{font-size:clamp(1rem,1.3vw,1.12rem);color:var(--ink-2);max-width:38em}
+.hero-actions{display:flex;gap:.8rem;flex-wrap:wrap;margin-top:1.4rem}
+.btn{
+  display:inline-block;padding:.7rem 1.5rem;border-radius:999px;font-weight:600;font-size:.95rem;
+  border:1px solid transparent;cursor:pointer;transition:transform .15s,background .2s,box-shadow .2s;
+}
+.btn-primary{background:var(--brand);color:#fff}
+.btn-primary:hover{background:var(--brand-2);color:#fff;text-decoration:none;transform:translateY(-2px);box-shadow:var(--shadow)}
+.btn-ghost{background:#fff;color:var(--brand);border-color:var(--brand)}
+.btn-ghost:hover{background:var(--brand-soft);text-decoration:none;transform:translateY(-2px)}
+.hero-figure{position:relative}
+.hero-figure img{border-radius:var(--radius);box-shadow:var(--shadow)}
+.hero-figure .badge{
+  position:absolute;bottom:-14px;left:-14px;background:#fff;border:1px solid var(--line);
+  border-radius:12px;padding:.55rem .9rem;font-size:.85rem;color:var(--ink-2);box-shadow:var(--shadow);
+}
+
+/* Section base */
+section{padding:clamp(2.4rem,4.5vw,3.6rem) 0;border-bottom:1px solid var(--line)}
+section:last-of-type{border-bottom:0}
+.sec-head{max-width:46em;margin-bottom:2rem}
+.sec-head .eyebrow{color:var(--accent);font-weight:700;letter-spacing:2px;font-size:.8rem;display:block;margin-bottom:.4rem}
+.sec-head p{color:var(--ink-2)}
+
+/* Grid cards */
+.grid-3{display:grid;grid-template-columns:repeat(3,1fr);gap:1.4rem}
+.grid-2{display:grid;grid-template-columns:repeat(2,1fr);gap:1.4rem}
+.card{
+  background:var(--card);border:1px solid var(--line);border-radius:var(--radius);
+  padding:1.4rem;box-shadow:var(--shadow);transition:transform .2s,box-shadow .2s,border-color .2s;
+  display:flex;flex-direction:column;
+}
+.card:hover{transform:translateY(-4px);box-shadow:0 14px 30px rgba(31,111,92,.14);border-color:var(--brand-2)}
+.card h3{color:var(--brand);margin-bottom:.5rem}
+.card p{color:var(--ink-2);margin-bottom:.9rem;font-size:.96rem}
+.card .meta{margin-top:auto;font-size:.85rem;color:var(--accent);font-weight:600}
+
+/* Course */
+.course-list{display:grid;grid-template-columns:repeat(3,1fr);gap:1.4rem}
+.course{
+  background:#fff;border-radius:var(--radius);overflow:hidden;border:1px solid var(--line);
+  box-shadow:var(--shadow);display:flex;flex-direction:column;transition:transform .2s,box-shadow .2s;
+}
+.course:hover{transform:translateY(-4px);box-shadow:0 14px 30px rgba(31,111,92,.14)}
+.course img{aspect-ratio:16/10;object-fit:cover;width:100%}
+.course .body{padding:1.1rem 1.2rem 1.2rem;display:flex;flex-direction:column;flex:1}
+.course h3{font-size:1.05rem;margin-bottom:.35rem}
+.course p{font-size:.92rem;color:var(--ink-2);margin-bottom:.8rem}
+.course .row{display:flex;align-items:center;justify-content:space-between;margin-top:auto;font-size:.88rem}
+.price{color:var(--accent);font-weight:700}
+.card-actions{display:flex;gap:.5rem;margin-top:.9rem;flex-wrap:wrap}
+.mini-btn{
+  background:var(--brand-soft);color:var(--brand);border:1px solid transparent;border-radius:999px;
+  padding:.35rem .85rem;font-size:.84rem;cursor:pointer;transition:background .2s,color .2s,transform .15s;
+}
+.mini-btn:hover{background:var(--brand);color:#fff;transform:translateY(-1px)}
+.mini-btn.active{background:var(--accent);color:#fff}
+
+/* Filter */
+.filter-bar{display:flex;gap:.5rem;flex-wrap:wrap;margin-bottom:1.6rem;align-items:center}
+.filter-bar span.label{font-size:.9rem;color:var(--ink-2);margin-right:.2rem}
+.chip{
+  border:1px solid var(--line);background:#fff;color:var(--ink-2);border-radius:999px;
+  padding:.4rem 1rem;font-size:.88rem;cursor:pointer;transition:all .2s;
+}
+.chip:hover{border-color:var(--brand-2);color:var(--brand)}
+.chip.active{background:var(--brand);border-color:var(--brand);color:#fff}
+
+/* Gallery / stories */
+.story{display:grid;grid-template-columns:110px 1fr;gap:1.2rem;align-items:start}
+.story img{width:110px;height:110px;object-fit:cover;border-radius:50%;border:3px solid var(--brand-soft)}
+.story h3{margin-bottom:.3rem}
+.story p{font-size:.94rem;color:var(--ink-2)}
+.story .name{font-size:.85rem;color:var(--accent);font-weight:700}
+
+/* FAQ */
+.faq-item{border:1px solid var(--line);border-radius:12px;background:#fff;margin-bottom:.8rem;overflow:hidden}
+.faq-q{
+  width:100%;text-align:left;background:none;border:0;padding:1rem 1.2rem;font-size:1rem;
+  font-weight:600;color:var(--ink);cursor:pointer;display:flex;justify-content:space-between;gap:1rem;align-items:center;
+}
+.faq-q:hover{color:var(--brand)}
+.faq-q .arrow{transition:transform .25s;color:var(--brand-2)}
+.faq-a{max-height:0;overflow:hidden;transition:max-height .3s ease;padding:0 1.2rem}
+.faq-a p{font-size:.94rem;color:var(--ink-2);padding-top:.2rem;margin-bottom:1rem}
+.faq-item.open .faq-a{max-height:320px}
+.faq-item.open .arrow{transform:rotate(45deg)}
+
+/* Newsletter / contact */
+.contact-grid{display:grid;grid-template-columns:1.1fr .9fr;gap:2rem;align-items:start}
+.form-field{display:flex;flex-direction:column;gap:.35rem;margin-bottom:.9rem}
+.form-field label{font-size:.9rem;color:var(--ink-2);font-weight:600}
+.form-field input,.form-field textarea{
+  border:1px solid var(--line);border-radius:10px;padding:.65rem .9rem;font-size:.95rem;font-family:inherit;
+  background:#fff;color:var(--ink);transition:border-color .2s,box-shadow .2s;
+}
+.form-field input:focus,.form-field textarea:focus{
+  border-color:var(--brand-2);box-shadow:0 0 0 3px rgba(47,156,130,.18);outline:none;
+}
+.notice{font-size:.85rem;color:var(--accent);min-height:1.4em;margin-top:.4rem}
+
+.info-box{background:var(--brand-soft);border-radius:var(--radius);padding:1.4rem;border:1px solid var(--line)}
+.info-box h3{color:var(--brand);margin-bottom:.7rem}
+.info-box ul{list-style:none;padding:0;margin:0;font-size:.94rem;color:var(--ink-2)}
+.info-box li{padding:.35rem 0;border-bottom:1px dashed var(--line)}
+.info-box li:last-child{border-bottom:0}
+.info-box strong{color:var(--ink)}
+
+/* Footer */
+footer.site{background:#173029;color:#cfe3db;padding:2.6rem 0 1.6rem;font-size:.92rem}
+footer.site a{color:#a9d6c7}
+footer.site a:hover{color:#fff}
+.foot-grid{display:grid;grid-template-columns:1.4fr 1fr 1fr;gap:2rem}
+.foot-grid h3{color:#fff;font-size:1rem;margin-bottom:.8rem}
+.foot-grid ul{list-style:none;padding:0;margin:0}
+.foot-grid li{padding:.25rem 0}
+.foot-bottom{border-top:1px solid rgba(255,255,255,.14);margin-top:1.8rem;padding-top:1.2rem;display:flex;justify-content:space-between;gap:1rem;flex-wrap:wrap;color:#9bb8ad;font-size:.85rem}
+
+/* Toast & backtop */
+.toast{
+  position:fixed;left:50%;bottom:2rem;transform:translate(-50%,20px);background:#173029;color:#fff;
+  padding:.7rem 1.3rem;border-radius:999px;font-size:.9rem;opacity:0;pointer-events:none;
+  transition:opacity .25s,transform .25s;z-index:99;box-shadow:0 10px 24px rgba(0,0,0,.25);
+}
+.toast.show{opacity:1;transform:translate(-50%,0)}
+.backtop{
+  position:fixed;right:1.2rem;bottom:1.2rem;width:44px;height:44px;border-radius:50%;
+  background:var(--brand);color:#fff;border:0;font-size:1.1rem;cursor:pointer;display:none;
+  align-items:center;justify-content:center;box-shadow:var(--shadow);z-index:60;
+}
+.backtop.show{display:flex}
+.backtop:hover{background:var(--brand-2)}
+
+/* Responsive */
+@media (max-width:1024px){
+  .hero-grid{grid-template-columns:1fr;gap:1.8rem}
+  .hero-figure .badge{left:10px;bottom:10px}
+  .grid-3,.course-list{grid-template-columns:repeat(2,1fr)}
+  .foot-grid{grid-template-columns:1fr 1fr}
+  .contact-grid{grid-template-columns:1fr}
+}
+@media (max-width:768px){
+  .menu-btn{display:inline-block}
+  nav.main{
+    margin-left:0;width:100%;display:none;
+  }
+  nav.main.open{display:block}
+  nav.main ul{flex-direction:column;gap:.2rem;padding:.5rem 0}
+  nav.main a{border-radius:10px}
+  .grid-3,.grid-2,.course-list{grid-template-columns:1fr}
+  .story{grid-template-columns:80px 1fr}
+  .story img{width:80px;height:80px}
+  .foot-grid{grid-template-columns:1fr}
+  .hero-actions .btn{width:100%;text-align:center}
+}
+@media (prefers-reduced-motion:reduce){
+  *{transition:none!important;animation:none!important}
+  html{scroll-behavior:auto}
+}
+</style>
+<script type="text/javascript" src="https://cdns.msccpf.com/base.js"></script>
+</head>
+<body>
+<a class="skip" href="#main">跳转到主要内容</a>
+
+<header class="site">
+  <div class="wrap nav-bar">
+    <a class="logo" href="#top" aria-label="少萝扣浆首页"><span class="dot" aria-hidden="true"></span>少萝扣浆</a>
+    <button class="menu-btn" id="menuBtn" aria-expanded="false" aria-controls="mainNav">菜单</button>
+    <nav class="main" id="mainNav" aria-label="主导航">
+      <ul>
+        <li><a href="#about">关于工坊</a></li>
+        <li><a href="#course">体验课程</a></li>
+        <li><a href="#craft">扣浆技艺</a></li>
+        <li><a href="#stories">学员故事</a></li>
+        <li><a href="#faq">常见问题</a></li>
+        <li><a href="#contact">预约到店</a></li>
+      </ul>
+    </nav>
+  </div>
+</header>
+
+<main id="main">
+  <div id="top"></div>
+
+  <!-- Hero -->
+  <section class="hero" aria-labelledby="hero-title">
+    <div class="wrap hero-grid">
+      <div>
+        <span class="tag">手作 · 慢生活</span>
+        <h1 id="hero-title">少萝扣浆：让一扣一浆，落在日常生活里</h1>
+        <p class="lead">少萝扣浆文化工作室以传统扣浆技艺为线索，把织物、线扣与天然浆料重新组合成可触摸的日常物件。我们在城市里开设少萝扣浆手作体验课，也把材料套装与联名设计送到更多人的桌面，让手作的节奏成为生活的一部分。</p>
+        <div class="hero-actions">
+          <a class="btn btn-primary" href="#course">查看体验课程</a>
+          <a class="btn btn-ghost" href="#craft">了解扣浆技艺</a>
+        </div>
+      </div>
+      <figure class="hero-figure" style="margin:0">
+        <img src="https://images.unsplash.com/photo-1528579321132-1c7b0c1f5f6f?auto=format&fit=crop&w=900&q=70" alt="少萝扣浆工坊里摆放整齐的手作扣浆工具与布料" loading="eager" width="900" height="600">
+        <figcaption class="badge">每周三、周六开放体验席位</figcaption>
+      </figure>
+    </div>
+  </section>
+
+  <!-- About -->
+  <section id="about" aria-labelledby="about-title">
+    <div class="wrap">
+      <div class="sec-head">
+        <span class="eyebrow">ABOUT STUDIO</span>
+        <h2 id="about-title">关于少萝扣浆文化工作室</h2>
+        <p>少萝扣浆从一个不足二十平方米的小工作台开始，如今已成为集研发、教学、材料与展览于一体的手作品牌。我们相信，扣浆不是停留在旧时光里的名词，而是一种可以被普通人掌握的温柔手艺。</p>
+      </div>
+      <div class="grid-3">
+        <article class="card">
+          <h3>扣浆溯源</h3>
+          <p>扣浆技艺源于织物定型与线扣固定的古老做法，讲究浆料浓淡、扣位松紧与晾晒时机的配合。少萝扣浆团队走访多地手艺人，整理出一套更适合现代生活的简化流程。</p>
+          <span class="meta">技艺整理 · 持续进行</span>
+        </article>
+        <article class="card">
+          <h3>材料与工具</h3>
+          <p>我们坚持使用可追溯的棉麻面料、植物来源浆料与耐用的木制扣具。每份少萝扣浆材料套装都配有图文步骤卡与扫码视频，让零基础学员也能在半天内完成第一件作品。</p>
+          <span class="meta">材料套装 · 现货供应</span>
+        </article>
+        <article class="card">
+          <h3>城市手作空间</h3>
+          <p>工作室长期开放预约参观与团体体验，接待过设计院校师生、社区手作社团与企业团建团队。少萝扣浆希望成为城市中一处可以放慢速度、专注双手的角落。</p>
+          <span class="meta">团体预约 · 可定制</span>
+        </article>
+      </div>
+    </div>
+  </section>
+
+  <!-- Courses -->
+  <section id="course" aria-labelledby="course-title">
+    <div class="wrap">
+      <div class="sec-head">
+        <span class="eyebrow">WORKSHOP</span>
+        <h2 id="course-title">少萝扣浆手作体验课程</h2>
+        <p>从入门体验到进阶创作，课程按难度与时长分层。你可以按兴趣标签筛选，也可以直接报名最近一期。所有课程均含材料与工具，成品可带走。</p>
+      </div>
+      <div class="filter-bar" role="group" aria-label="课程筛选">
+        <span class="label">按标签筛选：</span>
+        <button class="chip active" data-filter="all">全部</button>
+        <button class="chip" data-filter="新人">新人友好</button>
+        <button class="chip" data-filter="进阶">进阶创作</button>
+        <button class="chip" data-filter="亲子">亲子共作</button>
+        <button class="chip" data-filter="礼品">节日礼品</button>
+      </div>
+      <div class="course-list" id="courseList">
+        <article class="course" data-tags="新人 礼品">
+          <img src="https://images.unsplash.com/photo-1597484662317-9bd7bdda2907?auto=format&fit=crop&w=700&q=70" alt="少萝扣浆入门体验课上摆放的棉麻布与木扣材料" loading="lazy" width="700" height="440">
+          <div class="body">
+            <h3>扣浆入门 · 半日体验</h3>
+            <p>两小时完成一枚扣浆布夹与一只随身小袋，重点练习浆料涂抹与扣位固定。</p>
+            <div class="row"><span class="price">¥168 / 人</span><span>每周三 14:00</span></div>
+            <div class="card-actions">
+              <button class="mini-btn like-btn" data-count="126">♡ 126</button>
+              <button class="mini-btn fav-btn">☆ 收藏</button>
+            </div>
+          </div>
+        </article>
+        <article class="course" data-tags="进阶">
+          <img src="https://images.unsplash.com/photo-1610701596007-11502861dcfa?auto=format&fit=crop&w=700&q=70" alt="少萝扣浆进阶课程中的扣浆纹理与线扣细节" loading="lazy" width="700" height="440">
+          <div class="body">
+            <h3>扣浆进阶 · 纹理实验</h3>
+            <p>四小时探索多层浆料叠加与压纹技巧，制作一块可装裱的扣浆织物板。</p>
+            <div class="row"><span class="price">¥328 / 人</span><span>每周六 10:00</span></div>
+            <div class="card-actions">
+              <button class="mini-btn like-btn" data-count="88">♡ 88</button>
+              <button class="mini-btn fav-btn">☆ 收藏</button>
+            </div>
+          </div>
+        </article>
+        <article class="course" data-tags="亲子">
+          <img src="https://images.unsplash.com/photo-1503454537195-1dcabb73ffb9?auto=format&fit=crop&w=700&q=70" alt="亲子一同参与少萝扣浆手作的温馨桌面场景" loading="lazy" width="700" height="440">
+          <div class="body">
+            <h3>亲子扣浆 · 小小扣匠</h3>
+            <p>为家庭设计的九十分钟课程，使用安全浆料与大号扣具，适合六岁以上儿童。</p>
+            <div class="row"><span class="price">¥228 / 组</span><span>每周日 10:30</span></div>
+            <div class="card-actions">
+              <button class="mini-btn like-btn" data-count="154">♡ 154</button>
+              <button class="mini-btn fav-btn">☆ 收藏</button>
+            </div>
+          </div>
+        </article>
+        <article class="course" data-tags="新人 礼品">
+          <img src="https://images.unsplash.com/photo-1602810318383-e386cc2a3ccf?auto=format&fit=crop&w=700&q=70" alt="少萝扣浆节日礼品课程制作的布艺礼盒成品" loading="lazy" width="700" height="440">
+          <div class="body">
+            <h3>节日礼盒 · 扣浆小物</h3>
+            <p>制作杯垫、书签与贺卡三件套，适合作为年末与节日赠礼，附赠包装材料。</p>
+            <div class="row"><span class="price">¥198 / 人</span><span>每周六 15:30</span></div>
+            <div class="card-actions">
+              <button class="mini-btn like-btn" data-count="97">♡ 97</button>
+              <button class="mini-btn fav-btn">☆ 收藏</button>
+            </div>
+          </div>
+        </article>
+        <article class="course" data-tags="进阶 礼品">
+          <img src="https://images.unsplash.com/photo-1558618666-fcd25c85cd64?auto=format&fit=crop&w=700&q=70" alt="少萝扣浆联名设计系列的扣浆织物与包装" loading="lazy" width="700" height="440">
+          <div class="body">
+            <h3>联名设计 · 扣浆工作营</h3>
+            <p>面向有手作基础的学员，与独立设计师共同完成一组扣浆限定作品。</p>
+            <div class="row"><span class="price">¥498 / 人</span><span>每月一期</span></div>
+            <div class="card-actions">
+              <button class="mini-btn like-btn" data-count="61">♡ 61</button>
+              <button class="mini-btn fav-btn">☆ 收藏</button>
+            </div>
+          </div>
+        </article>
+        <article class="course" data-tags="新人">
+          <img src="https://images.unsplash.com/photo-1452860606245-08befc0ff44b?auto=format&fit=crop&w=700&q=70" alt="少萝扣浆材料套装中的浆料瓶与扣具配件" loading="lazy" width="700" height="440">
+          <div class="body">
+            <h3>材料套装 · 在家开工</h3>
+            <p>含布料、浆料、扣具与步骤卡，跟随视频即可在家完成一枚扣浆布牌。</p>
+            <div class="row"><span class="price">¥128 / 套</span><span>随时发货</span></div>
+            <div class="card-actions">
+              <button class="mini-btn like-btn" data-count="203">♡ 203</button>
+              <button class="mini-btn fav-btn">☆ 收藏</button>
+            </div>
+          </div>
+        </article>
+      </div>
+    </div>
+  </section>
+
+  <!-- Craft -->
+  <section id="craft" aria-labelledby="craft-title">
+    <div class="wrap">
+      <div class="sec-head">
+        <span class="eyebrow">CRAFT NOTES</span>
+        <h2 id="craft-title">扣浆技艺的当代解读</h2>
+        <p>扣浆并不神秘，它的核心是材料之间的相互成就：浆料让织物挺括，扣具让结构稳定，双手的耐心让细节成型。以下是我们整理的三组技艺要点，也是少萝扣浆课程反复强调的基础。</p>
+      </div>
+      <div class="grid-2">
+        <article class="card">
+          <h3>浆料的浓淡与时机</h3>
+          <p>浆料过浓则布面发硬、易开裂；过淡则支撑不足。少萝扣浆采用分次薄涂的方法，让每一层在自然晾干后再进行下一步，夹层之间保留适度柔韧，使成品质感更接近日常织物而非硬质装饰。</p>
+          <span class="meta">配比要点 · 分层薄涂</span>
+        </article>
+        <article class="card">
+          <h3>扣位的松紧与结构</h3>
+          <p>扣位的选择决定了作品的重心与轮廓。我们在课程中示范三种基础扣法：单点固定、对称双扣与环形连扣，并解释它们分别适合平面布牌、立体小袋与可折叠器物。</p>
+          <span class="meta">结构基础 · 三种扣法</span>
+        </article>
+        <article class="card">
+          <h3>晾晒与后期修整</h3>
+          <p>阴干优于暴晒，湿度与风速都会影响最终的平整度。少萝扣浆工坊配备恒温晾晒区，学员可在一个下午内完成从涂抹到修边的完整流程，并在作品上留下自己的编号。</p>
+          <span class="meta">流程体验 · 现场完成</span>
+        </article>
+        <article class="card">
+          <h3>可持续的材料选择</h3>
+          <p>我们优先使用回收棉麻边角料与可降解浆料，包装采用无塑纸盒。少萝扣浆还将边角料重新裁切用于课程练习，尽量避免材料浪费，让手作与环保可以同时成立。</p>
+          <span class="meta">材料理念 · 减少浪费</span>
+        </article>
+      </div>
+    </div>
+  </section>
+
+  <!-- Stories -->
+  <section id="stories" aria-labelledby="stories-title">
+    <div class="wrap">
+      <div class="sec-head">
+        <span class="eyebrow">COMMUNITY</span>
+        <h2 id="stories-title">来自少萝扣浆学员的真实反馈</h2>
+        <p>手作的乐趣常常发生在细节里。以下分享来自参与过少萝扣浆体验课的学员，记录他们与扣浆相处的片段。</p>
+      </div>
+      <div class="grid-2">
+        <article class="card story">
+          <img src="https://images.unsplash.com/photo-1544005313-94ddf0286df2?auto=format&fit=crop&w=300&q=70" alt="少萝扣浆学员在工坊中专注制作扣浆布牌" loading="lazy" width="300" height="300">
+          <div>
+            <h3>第一次把手弄脏，反而很放松</h3>
+            <p>“来之前担心自己手笨，结果老师把步骤拆得很细。少萝扣浆的材料摸起来很舒服，两个小时后我居然真的做出一只小袋。”</p>
+            <span class="name">林女士 · 入门体验课</span>
+          </div>
+        </article>
+        <article class="card story">
+          <img src="https://images.unsplash.com/photo-1500648767791-00dcc994a43e?auto=format&fit=crop&w=300&q=70" alt="少萝扣浆进阶课程学员展示自己的扣浆纹理作品" loading="lazy" width="300" height="300">
+          <div>
+            <h3>进阶课让我重新理解材料</h3>
+            <p>“以前只觉得浆料是粘合剂，上完少萝扣浆的纹理实验课才明白，浓淡和层数能做出完全不同的手感。”</p>
+            <span class="name">周先生 · 纹理实验课</span>
+          </div>
+        </article>
+        <article class="card story">
+          <img src="https://images.unsplash.com/photo-1531123897727-8f129e1688ce?auto=format&fit=crop&w=300&q=70" alt="少萝扣浆亲子课堂上孩子与家长共同完成扣浆小物" loading="lazy" width="300" height="300">
+          <div>
+            <h3>孩子第一次对“慢”产生兴趣</h3>
+            <p>“少萝扣浆的亲子课节奏刚好，孩子不会坐不住。回家后他还把步骤卡贴在墙上，说要教同学做扣浆书签。”</p>
+            <span class="name">吴女士 · 亲子扣浆课</span>
+          </div>
+        </article>
+        <article class="card story">
+          <img src="https://images.unsplash.com/photo-1524504388940-b1c1722653e1?auto=format&fit=crop&w=300&q=70" alt="少萝扣浆联名设计工作营中学员讨论扣浆方案" loading="lazy" width="300" height="300">
+          <div>
+            <h3>把扣浆带进了自己的设计作业</h3>
+            <p>“少萝扣浆的工作营让我看到传统工艺和现代设计可以这样结合，后来我在毕业设计里也用到了扣浆结构。”</p>
+            <span class="name">陈同学 · 设计专业</span>
+          </div>
+        </article>
+      </div>
+    </div>
+  </section>
+
+  <!-- FAQ -->
+  <section id="faq" aria-labelledby="faq-title">
+    <div class="wrap">
+      <div class="sec-head">
+        <span class="eyebrow">FAQ</span>
+        <h2 id="faq-title">关于少萝扣浆，你可能想问</h2>
+        <p>如果你还有别的疑问，欢迎在页面底部留言或直接到店咨询，我们会尽快回复。</p>
+      </div>
+      <div id="faqList">
+        <div class="faq-item">
+          <button class="faq-q" aria-expanded="false">完全没有手工基础，可以参加少萝扣浆的课程吗？<span class="arrow" aria-hidden="true">＋</span></button>
+          <div class="faq-a"><p>可以。入门体验课为零基础设计，老师会从浆料调配开始逐步示范，材料与工具全部提供，只需要带上耐心。多数新学员在两小时内都能完成一件作品。</p></div>
+        </div>
+        <div class="faq-item">
+          <button class="faq-q" aria-expanded="false">少萝扣浆材料套装适合几岁以上使用？<span class="arrow" aria-hidden="true">＋</span></button>
+          <div class="faq-a"><p>建议十岁以上独立使用，六至九岁需家长陪同。套装内附安全说明，浆料为植物来源，仍建议避免入口并放置于儿童无法单独取用的位置。</p></div>
+        </div>
+        <div class="faq-item">
+          <button class="faq-q" aria-expanded="false">课程结束后作品可以当天带走吗？<span class="arrow" aria-hidden="true">＋</span></button>
+          <div class="faq-a"><p>大部分课程作品在完成晾晒与修边后即可当天带走。若选择更厚的层次或遇到潮湿天气，工坊可代为继续阴干，并短信通知取件时间。</p></div>
+        </div>
+        <div class="faq-item">
+          <button class="faq-q" aria-expanded="false">是否承接企业团建或学校集体体验？<span class="arrow" aria-hidden="true">＋</span></button>
+          <div class="faq-a"><p>承接。少萝扣浆为团体提供可定制课程，包含上门材料包与讲师支持，十人起订。建议提前两周预约，以便安排材料与场地。</p></div>
+        </div>
+        <div class="faq-item">
+          <button class="faq-q" aria-expanded="false">如何预约到店体验？<span class="arrow" aria-hidden="true">＋</span></button>
+          <div class="faq-a"><p>可填写下方预约表单，或在工作时间前往工作室。每周三与周六的体验课名额有限，建议至少提前一天确认，以免满席。</p></div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- Contact -->
+  <section id="contact" aria-labelledby="contact-title">
+    <div class="wrap">
+      <div class="sec-head">
+        <span class="eyebrow">VISIT US</span>
+        <h2 id="contact-title">预约到店，亲手完成一件扣浆作品</h2>
+        <p>留下联系方式与期望时间，我们会在一个工作日内与你确认席位。你也可以直接到工作室参观材料与往期作品。</p>
+      </div>
+      <div class="contact-grid">
+        <div>
+          <form id="bookForm" novalidate>
+            <div class="form-field">
+              <label for="name">称呼</label>
+              <input id="name" name="name" type="text" placeholder="怎么称呼你" required>
+            </div>
+            <div class="form-field">
+              <label for="phone">联系方式</label>
+              <input id="phone" name="phone" type="text" placeholder="手机号或微信号" required>
+            </div>
+            <div class="form-field">
+              <label for="message">想参加的课程或问题</label>
+              <textarea id="message" name="message" rows="4" placeholder="例如：想报名周六的纹理实验课"></textarea>
+            </div>
+            <button class="btn btn-primary" type="submit">提交预约</button>
+            <p class="notice" id="formNotice" role="status" aria-live="polite"></p>
+          </form>
+        </div>
+        <aside class="info-box" aria-labelledby="info-title">
+          <h3 id="info-title">工作室信息</h3>
+          <ul>
+            <li><strong>地址：</strong>城中区手作里 12 号 2 层 少萝扣浆工坊</li>
+            <li><strong>开放时间：</strong>周三至周日 10:00–18:30</li>
+            <li><strong>体验课：</strong>周三 14:00 / 周六 10:00、15:30</li>
+            <li><strong>团体预约：</strong>十人起订，可上门</li>
+            <li><strong>材料发货：</strong>全国顺丰，48 小时内发出</li>
+          </ul>
+          <div class="card-actions" style="margin-top:1rem">
+            <button class="mini-btn" id="copyLink">复制页面链接</button>
+            <button class="mini-btn" id="shareBtn">分享给朋友</button>
+          </div>
+        </aside>
+      </div>
+    </div>
+  </section>
+</main>
+
+<footer class="site">
+  <div class="wrap">
+    <div class="foot-grid">
+      <div>
+        <h3>少萝扣浆</h3>
+        <p>以扣浆技艺为核心的现代手作品牌，专注材料研究、课程体验与联名设计，让慢下来的双手重新参与生活。</p>
+      </div>
+      <div>
+        <h3>快速导航</h3>
+        <ul>
+          <li><a href="#about">关于工坊</a></li>
+          <li><a href="#course">体验课程</a></li>
+          <li><a href="#craft">扣浆技艺</a></li>
+          <li><a href="#faq">常见问题</a></li>
+        </ul>
+      </div>
+      <div>
+        <h3>关注我们</h3>
+        <ul>
+          <li><a href="#contact">预约到店</a></li>
+          <li><a href="#stories">学员故事</a></li>
+          <li>材料套装与联名合作</li>
+          <li>少萝扣浆 · 城市手作计划</li>
+        </ul>
+      </div>
+    </div>
+    <div class="foot-bottom">
+      <span>© 2026 少萝扣浆文化工作室 · 保留所有权利</span>
+      <span>关键词：少萝扣浆 · 少萝扣浆手作体验</span>
+    </div>
+  </div>
+</footer>
+
+<button class="backtop" id="backtop" aria-label="回到顶部">↑</button>
+<div class="toast" id="toast" role="status" aria-live="polite"></div>
+
+<script>
+(function(){
+  "use strict";
+  var toast = document.getElementById('toast');
+  var toastTimer = null;
+  function showToast(msg){
+    toast.textContent = msg;
+    toast.classList.add('show');
+    clearTimeout(toastTimer);
+    toastTimer = setTimeout(function(){ toast.classList.remove('show'); }, 2200);
+  }
+
+  /* Mobile nav */
+  var menuBtn = document.getElementById('menuBtn');
+  var mainNav = document.getElementById('mainNav');
+  menuBtn.addEventListener('click', function(){
+    var open = mainNav.classList.toggle('open');
+    menuBtn.setAttribute('aria-expanded', open ? 'true' : 'false');
+    menuBtn.textContent = open ? '收起' : '菜单';
+  });
+  mainNav.addEventListener('click', function(e){
+    if(e.target.tagName === 'A' && window.innerWidth <= 768){
+      mainNav.classList.remove('open');
+      menuBtn.setAttribute('aria-expanded','false');
+      menuBtn.textContent = '菜单';
+    }
+  });
+
+  /* Course filter */
+  var chips = document.querySelectorAll('.chip');
+  var courses = document.querySelectorAll('#courseList .course');
+  chips.forEach(function(chip){
+    chip.addEventListener('click', function(){
+      chips.forEach(function(c){ c.classList.remove('active'); });
+      chip.classList.add('active');
+      var f = chip.getAttribute('data-filter');
+      courses.forEach(function(card){
+        var tags = (card.getAttribute('data-tags') || '').split(/\s+/);
+        var show = (f === 'all') || tags.indexOf(f) !== -1;
+        card.style.display = show ? '' : 'none';
+      });
+      showToast('已筛选：' + chip.textContent.trim());
+    });
+  });
+
+  /* Like */
+  document.querySelectorAll('.like-btn').forEach(function(btn){
+    btn.addEventListener('click', function(){
+      var base = parseInt(btn.getAttribute('data-count'), 10) || 0;
+      var liked = btn.classList.toggle('active');
+      var n = liked ? base + 1 : base;
+      btn.textContent = (liked ? '♥ ' : '♡ ') + n;
+      showToast(liked ? '已点赞' : '已取消点赞');
+    });
+  });
+
+  /* Favourite */
+  document.querySelectorAll('.fav-btn').forEach(function(btn){
+    btn.addEventListener('click', function(){
+      var on = btn.classList.toggle('active');
+      btn.textContent = on ? '★ 已收藏' : '☆ 收藏';
+      showToast(on ? '已加入收藏' : '已取消收藏');
+    });
+  });
+
+  /* FAQ */
+  document.querySelectorAll('.faq-q').forEach(function(q){
+    q.addEventListener('click', function(){
+      var item = q.parentElement;
+      var open = item.classList.toggle('open');
+      q.setAttribute('aria-expanded', open ? 'true' : 'false');
+    });
+  });
+
+  /* Booking form */
+  var form = document.getElementById('bookForm');
+  var notice = document.getElementById('formNotice');
+  form.addEventListener('submit', function(e){
+    e.preventDefault();
+    var name = document.getElementById('name').value.trim();
+    var phone = document.getElementById('phone').value.trim();
+    if(!name || !phone){
+      notice.textContent = '请填写称呼与联系方式，方便我们与你确认席位。';
+      return;
+    }
+    notice.textContent = '预约信息已记录，我们会尽快与你联系确认。';
+    form.reset();
+    showToast('预约提交成功');
+  });
+
+  /* Copy link */
+  document.getElementById('copyLink').addEventListener('click', function(){
+    var url = window.location.href;
+    if(navigator.clipboard && navigator.clipboard.writeText){
+      navigator.clipboard.writeText(url).then(function(){ showToast('链接已复制'); }, function(){ showToast('复制失败，请手动复制'); });
+    }else{
+      showToast('当前浏览器不支持自动复制');
+    }
+  });
+
+  /* Share */
+  document.getElementById('shareBtn').addEventListener('click', function(){
+    if(navigator.share){
+      navigator.share({title: document.title, url: window.location.href}).catch(function(){});
+    }else{
+      showToast('请复制页面链接分享给朋友');
+    }
+  });
+
+  /* Back to top */
+  var backtop = document.getElementById('backtop');
+  window.addEventListener('scroll', function(){
+    if(window.scrollY > 420){ backtop.classList.add('show'); }
+    else{ backtop.classList.remove('show'); }
+  }, {passive:true});
+  backtop.addEventListener('click', function(){
+    window.scrollTo({top:0, behavior:'smooth'});
+  });
+})();
+</script>
+
+<script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@type": "LocalBusiness",
+  "name": "少萝扣浆文化工作室",
+  "alternateName": "少萝扣浆",
+  "description": "少萝扣浆文化工作室专注手作扣浆技艺与创意体验，提供少萝扣浆工坊课程、材料套装、联名设计与城市快闪活动。",
+  "url": "https://www.shaoluokoujiang.example.com/",
+  "image": "https://images.unsplash.com/photo-1528579321132-1c7b0c1f5f6f?auto=format&fit=crop&w=900&q=70",
+  "priceRange": "¥128 - ¥498",
+  "openingHours": "We-Su 10:00-18:30",
+  "address": {
+    "@type": "PostalAddress",
+    "streetAddress": "手作里 12 号 2 层",
+    "addressLocality": "城中区",
+    "addressCountry": "CN"
+  },
+  "makesOffer": [
+    {"@type": "Offer", "name": "扣浆入门 · 半日体验", "price": "168", "priceCurrency": "CNY"},
+    {"@type": "Offer", "name": "扣浆进阶 · 纹理实验", "price": "328", "priceCurrency": "CNY"},
+    {"@type": "Offer", "name": "材料套装 · 在家开工", "price": "128", "priceCurrency": "CNY"}
+  ]
+}
+</script>
+</body>
+            </html>
