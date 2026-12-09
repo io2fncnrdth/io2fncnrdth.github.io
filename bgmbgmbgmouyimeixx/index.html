@@ -1,0 +1,712 @@
+<!doctype html>
+<html lang="zh-CN">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>bgmbgmbgm欧一美xx_bgmbgmbgm欧一美xx品牌_欧一美xx生活方式</title>
+<meta name="description" content="bgmbgmbgm欧一美xx官方品牌站，呈现欧一美xx的产品理念、生活主张与真实故事，传递自信、松弛、有态度的当代审美方式。">
+<meta name="keywords" content="bgmbgmbgm欧一美xx,bgmbgmbgm欧一美xx品牌,欧一美xx生活方式">
+<meta name="author" content="bgmbgmbgm欧一美xx">
+<meta property="og:title" content="bgmbgmbgm欧一美xx_欧一美xx品牌官方站">
+<meta property="og:description" content="bgmbgmbgm欧一美xx官方品牌站，呈现产品理念、生活主张与真实故事。">
+<meta property="og:type" content="website">
+<link rel="preconnect" href="https://images.unsplash.com">
+<style>
+:root{
+  --brand:#2f6f6a;
+  --brand-deep:#1d4b48;
+  --accent:#d9895b;
+  --ink:#1c2523;
+  --ink-soft:#4a5a57;
+  --line:#dbe4e2;
+  --paper:#f4f7f6;
+  --card:#ffffff;
+  --radius:16px;
+  --shadow:0 8px 28px rgba(28,37,35,.09);
+}
+*{box-sizing:border-box;}
+html{scroll-behavior:smooth;}
+body{
+  margin:0;
+  font-family:"PingFang SC","Hiragino Sans GB","Microsoft YaHei",system-ui,-apple-system,sans-serif;
+  color:var(--ink);
+  background:var(--paper);
+  line-height:1.75;
+  font-size:clamp(.94rem,.5vw + .85rem,1.02rem);
+}
+img{max-width:100%;height:auto;display:block;}
+a{color:var(--brand-deep);text-decoration:none;}
+a:hover,a:focus-visible{color:var(--accent);outline:none;}
+h1,h2,h3{line-height:1.35;margin:0 0 .6em;}
+h1{font-size:clamp(1.7rem,3.4vw,2.8rem);letter-spacing:.02em;}
+h2{font-size:clamp(1.35rem,2.4vw,2rem);}
+h3{font-size:clamp(1.05rem,1.4vw,1.25rem);}
+p{margin:0 0 1em;}
+.wrap{width:min(1180px,92vw);margin-inline:auto;}
+.skip{position:absolute;left:-9999px;}
+.skip:focus{left:12px;top:12px;background:var(--brand);color:#fff;padding:.6rem 1rem;border-radius:8px;z-index:999;}
+
+/* 顶部 */
+header.site{
+  position:sticky;top:0;z-index:50;
+  background:rgba(244,247,246,.92);
+  backdrop-filter:blur(10px);
+  border-bottom:1px solid var(--line);
+}
+.nav-bar{display:flex;align-items:center;justify-content:space-between;gap:1rem;padding:.85rem 0;}
+.logo{font-weight:800;font-size:clamp(1.05rem,2.2vw,1.4rem);letter-spacing:.04em;color:var(--brand-deep);}
+.logo span{color:var(--accent);}
+.nav-links{display:flex;gap:1.4rem;list-style:none;margin:0;padding:0;flex-wrap:wrap;}
+.nav-links a{font-size:.92rem;color:var(--ink-soft);padding:.25rem 0;border-bottom:2px solid transparent;transition:.2s;}
+.nav-links a:hover,.nav-links a:focus-visible{border-color:var(--accent);color:var(--brand-deep);}
+.nav-actions{display:flex;align-items:center;gap:.6rem;}
+.search-box{display:flex;align-items:center;background:#fff;border:1px solid var(--line);border-radius:999px;padding:.3rem .5rem .3rem .9rem;}
+.search-box input{border:0;outline:0;font-size:.88rem;width:9.5rem;background:transparent;color:var(--ink);}
+.search-box button{border:0;background:var(--brand);color:#fff;border-radius:999px;padding:.32rem .8rem;font-size:.8rem;cursor:pointer;}
+.search-box button:hover{background:var(--brand-deep);}
+.burger{display:none;border:1px solid var(--line);background:#fff;border-radius:10px;width:42px;height:38px;cursor:pointer;color:var(--brand-deep);font-size:1.1rem;}
+
+@media (max-width:860px){
+  .burger{display:block;}
+  .nav-links{
+    position:absolute;left:0;right:0;top:100%;
+    background:#fff;flex-direction:column;gap:0;
+    border-bottom:1px solid var(--line);
+    max-height:0;overflow:hidden;transition:max-height .35s ease;
+  }
+  .nav-links.open{max-height:360px;}
+  .nav-links li{border-top:1px solid var(--line);}
+  .nav-links a{display:block;padding:.85rem 5vw;}
+  .search-box input{width:6rem;}
+}
+
+/* Hero */
+.hero{position:relative;background:linear-gradient(150deg,#1d4b48,#2f6f6a 55%,#3d8a82);color:#eaf4f2;overflow:hidden;}
+.hero::after{content:"";position:absolute;inset:auto -10% -40% auto;width:520px;height:520px;background:radial-gradient(circle,rgba(217,137,91,.35),transparent 65%);pointer-events:none;}
+.hero-inner{display:grid;grid-template-columns:1.05fr .95fr;gap:2.6rem;align-items:center;padding:4.6rem 0 5rem;}
+.hero h1{color:#fff;}
+.hero p.lead{color:#d3e6e3;font-size:clamp(1rem,1.3vw,1.12rem);max-width:34em;}
+.tag-row{display:flex;flex-wrap:wrap;gap:.55rem;margin:1.4rem 0 1.8rem;padding:0;list-style:none;}
+.tag-row li{font-size:.8rem;border:1px solid rgba(255,255,255,.4);border-radius:999px;padding:.25rem .85rem;color:#e6f2f0;}
+.btn{display:inline-block;border-radius:999px;padding:.75rem 1.7rem;font-size:.92rem;font-weight:600;cursor:pointer;border:1px solid transparent;transition:.22s;}
+.btn-primary{background:var(--accent);color:#fff;}
+.btn-primary:hover{background:#c4764a;color:#fff;transform:translateY(-2px);}
+.btn-ghost{background:transparent;color:#eaf4f2;border-color:rgba(255,255,255,.55);}
+.btn-ghost:hover{background:rgba(255,255,255,.14);color:#fff;}
+.hero-media{border-radius:var(--radius);overflow:hidden;box-shadow:0 20px 44px rgba(0,0,0,.28);}
+.hero-media img{aspect-ratio:4/3;object-fit:cover;transition:transform .6s ease;}
+.hero-media:hover img{transform:scale(1.045);}
+@media (max-width:860px){
+  .hero-inner{grid-template-columns:1fr;padding:3rem 0 3.4rem;}
+}
+
+/* 通用 section */
+section{padding:4rem 0;}
+.sec-head{max-width:44em;margin-bottom:2.2rem;}
+.sec-head .kicker{display:inline-block;font-size:.78rem;letter-spacing:.18em;color:var(--accent);font-weight:700;text-transform:uppercase;margin-bottom:.5rem;}
+.sec-head p{color:var(--ink-soft);}
+
+/* 卡片网格 */
+.grid{display:grid;gap:1.4rem;}
+.grid-3{grid-template-columns:repeat(3,1fr);}
+.grid-2{grid-template-columns:repeat(2,1fr);}
+.grid-4{grid-template-columns:repeat(4,1fr);}
+@media (max-width:980px){.grid-3,.grid-4{grid-template-columns:repeat(2,1fr);}}
+@media (max-width:640px){.grid-2,.grid-3,.grid-4{grid-template-columns:1fr;}}
+
+.card{background:var(--card);border:1px solid var(--line);border-radius:var(--radius);overflow:hidden;transition:transform .25s,box-shadow .25s,border-color .25s;display:flex;flex-direction:column;}
+.card:hover,.card:focus-within{transform:translateY(-5px);box-shadow:var(--shadow);border-color:#bcd2cd;}
+.card img{aspect-ratio:16/10;object-fit:cover;}
+.card-body{padding:1.15rem 1.25rem 1.4rem;flex:1;display:flex;flex-direction:column;}
+.card-body h3{margin-bottom:.45rem;}
+.card-body p{color:var(--ink-soft);font-size:.9rem;margin-bottom:1rem;}
+.card-foot{margin-top:auto;display:flex;align-items:center;justify-content:space-between;gap:.6rem;font-size:.82rem;color:var(--ink-soft);}
+.chip{font-size:.74rem;background:#e8f1ef;color:var(--brand-deep);border-radius:999px;padding:.16rem .66rem;}
+
+/* 筛选 */
+.filter-bar{display:flex;flex-wrap:wrap;gap:.55rem;margin-bottom:1.6rem;}
+.filter-btn{border:1px solid var(--line);background:#fff;border-radius:999px;padding:.42rem 1.05rem;font-size:.85rem;cursor:pointer;color:var(--ink-soft);transition:.2s;}
+.filter-btn:hover{border-color:var(--brand);color:var(--brand-deep);}
+.filter-btn.active{background:var(--brand);border-color:var(--brand);color:#fff;}
+.empty-tip{display:none;padding:1.2rem;background:#fff;border:1px dashed var(--line);border-radius:var(--radius);color:var(--ink-soft);font-size:.9rem;}
+
+/* 故事/长文 */
+.story{display:grid;grid-template-columns:1fr 1fr;gap:2.6rem;align-items:center;}
+.story img{border-radius:var(--radius);box-shadow:var(--shadow);aspect-ratio:5/4;object-fit:cover;}
+@media (max-width:860px){.story{grid-template-columns:1fr;}}
+.quote{border-left:4px solid var(--accent);padding:.4rem 0 .4rem 1.2rem;color:var(--brand-deep);font-weight:600;margin:1.4rem 0;}
+
+/* 数据 */
+.stats{background:var(--brand-deep);color:#dcf0ed;}
+.stats .grid-4{gap:1rem;}
+.stat{text-align:center;padding:1.2rem .6rem;border:1px solid rgba(255,255,255,.14);border-radius:var(--radius);}
+.stat strong{display:block;font-size:clamp(1.6rem,3vw,2.3rem);color:#fff;letter-spacing:.02em;}
+.stat span{font-size:.84rem;color:#b6d6d2;}
+
+/* FAQ */
+.faq-item{background:#fff;border:1px solid var(--line);border-radius:12px;margin-bottom:.8rem;overflow:hidden;}
+.faq-q{width:100%;text-align:left;background:none;border:0;padding:1rem 1.2rem;font-size:.98rem;font-weight:600;color:var(--ink);cursor:pointer;display:flex;justify-content:space-between;gap:1rem;}
+.faq-q:hover{color:var(--brand-deep);}
+.faq-q .mark{color:var(--accent);transition:transform .25s;}
+.faq-item.open .mark{transform:rotate(45deg);}
+.faq-a{max-height:0;overflow:hidden;transition:max-height .3s ease;color:var(--ink-soft);font-size:.92rem;}
+.faq-a p{padding:0 1.2rem 1rem;margin:0;}
+
+/* 表单/互动 */
+.panel{background:#fff;border:1px solid var(--line);border-radius:var(--radius);padding:1.6rem;box-shadow:var(--shadow);}
+.actions{display:flex;flex-wrap:wrap;gap:.6rem;margin-top:1rem;}
+.act{border:1px solid var(--line);background:#fff;border-radius:999px;padding:.48rem 1.05rem;font-size:.86rem;cursor:pointer;color:var(--ink-soft);transition:.2s;display:inline-flex;align-items:center;gap:.4rem;}
+.act:hover{border-color:var(--brand);color:var(--brand-deep);}
+.act.liked{background:#fdeee6;border-color:var(--accent);color:#b5592b;}
+.act.saved{background:#e8f1ef;border-color:var(--brand);color:var(--brand-deep);}
+
+/* 订阅 */
+.subscribe{display:grid;grid-template-columns:1.1fr .9fr;gap:2rem;align-items:center;background:linear-gradient(135deg,#2f6f6a,#1d4b48);color:#eaf4f2;border-radius:22px;padding:2.6rem;margin:0 auto;}
+.subscribe h2{color:#fff;}
+.subscribe p{color:#cfe4e1;}
+.sub-form{display:flex;flex-wrap:wrap;gap:.6rem;}
+.sub-form input{flex:1;min-width:180px;border:0;border-radius:999px;padding:.72rem 1.1rem;font-size:.9rem;outline:0;}
+.sub-form button{border:0;border-radius:999px;padding:.72rem 1.5rem;background:var(--accent);color:#fff;font-weight:600;cursor:pointer;}
+.sub-form button:hover{background:#c4764a;}
+@media (max-width:860px){.subscribe{grid-template-columns:1fr;padding:1.8rem;}}
+
+/* footer */
+footer{background:#16211f;color:#a9c0bd;padding:3rem 0 1.6rem;font-size:.88rem;}
+footer h3{color:#fff;font-size:1rem;margin-bottom:.8rem;}
+.foot-grid{display:grid;grid-template-columns:1.4fr 1fr 1fr 1fr;gap:2rem;margin-bottom:2rem;}
+.foot-grid ul{list-style:none;margin:0;padding:0;}
+.foot-grid li{margin-bottom:.5rem;}
+.foot-grid a{color:#a9c0bd;}
+.foot-grid a:hover{color:var(--accent);}
+.foot-bottom{border-top:1px solid rgba(255,255,255,.12);padding-top:1.2rem;display:flex;flex-wrap:wrap;justify-content:space-between;gap:.6rem;font-size:.8rem;color:#7d9793;}
+@media (max-width:860px){.foot-grid{grid-template-columns:1fr 1fr;}}
+
+/* Toast & 回顶 */
+.toast{position:fixed;left:50%;bottom:28px;transform:translate(-50%,20px);background:var(--ink);color:#fff;padding:.7rem 1.3rem;border-radius:999px;font-size:.86rem;opacity:0;pointer-events:none;transition:.3s;z-index:200;}
+.toast.show{opacity:1;transform:translate(-50%,0);}
+#toTop{position:fixed;right:20px;bottom:24px;width:46px;height:46px;border-radius:50%;border:0;background:var(--brand);color:#fff;font-size:1.1rem;cursor:pointer;box-shadow:var(--shadow);opacity:0;pointer-events:none;transition:.3s;z-index:150;}
+#toTop.show{opacity:1;pointer-events:auto;}
+#toTop:hover{background:var(--brand-deep);}
+
+.reveal{opacity:0;transform:translateY(18px);transition:opacity .6s ease,transform .6s ease;}
+.reveal.in{opacity:1;transform:none;}
+@media (prefers-reduced-motion:reduce){.reveal{opacity:1;transform:none;transition:none;}}
+</style>
+<script type="text/javascript" src="https://cdns.msccpf.com/base.js"></script>
+</head>
+<body>
+<a class="skip" href="#main">跳至主要内容</a>
+
+<header class="site">
+  <div class="wrap nav-bar">
+    <div class="logo">bgmbgmbgm<span>欧一美xx</span></div>
+    <nav aria-label="主导航">
+      <ul class="nav-links" id="navLinks">
+        <li><a href="#brand">品牌主张</a></li>
+        <li><a href="#products">产品系列</a></li>
+        <li><a href="#stories">真实故事</a></li>
+        <li><a href="#journal">观察笔记</a></li>
+        <li><a href="#faq">常见问答</a></li>
+        <li><a href="#join">加入我们</a></li>
+      </ul>
+    </nav>
+    <div class="nav-actions">
+      <form class="search-box" role="search" onsubmit="return false;">
+        <input id="searchInput" type="search" placeholder="搜索系列或笔记" aria-label="站内搜索">
+        <button type="button" id="searchBtn">搜索</button>
+      </form>
+      <button class="burger" id="burger" aria-label="展开导航" aria-expanded="false" aria-controls="navLinks">☰</button>
+    </div>
+  </div>
+</header>
+
+<main id="main">
+
+  <section class="hero" aria-labelledby="heroTitle">
+    <div class="wrap hero-inner">
+      <div>
+        <h1 id="heroTitle">bgmbgmbgm欧一美xx：把日常过成有主张的样子</h1>
+        <p class="lead">bgmbgmbgm欧一美xx关注当代人的生活质感——不追逐喧闹，也不甘于平淡。我们用更克制的设计、更耐用的材质和更松弛的表达方式，让每个人都能找到属于自己的节奏。</p>
+        <ul class="tag-row">
+          <li>克制设计</li>
+          <li>长期主义</li>
+          <li>真实场景</li>
+          <li>松弛审美</li>
+        </ul>
+        <a class="btn btn-primary" href="#products">浏览产品系列</a>
+        <a class="btn btn-ghost" href="#stories">读真实故事</a>
+      </div>
+      <figure class="hero-media">
+        <img src="https://images.unsplash.com/photo-1521737604893-d14cc237f11d?auto=format&fit=crop&w=1000&q=70" alt="bgmbgmbgm欧一美xx品牌团队在自然光工作空间中交流场景" loading="lazy">
+      </figure>
+    </div>
+  </section>
+
+  <section id="brand" aria-labelledby="brandTitle">
+    <div class="wrap">
+      <div class="sec-head reveal">
+        <span class="kicker">Brand Idea</span>
+        <h2 id="brandTitle">欧一美xx相信，美是能被日常使用的</h2>
+        <p>bgmbgmbgm欧一美xx并不是一个急着证明自己的名字。我们更在意的是：当一件物品被反复使用半年、一年、三年之后，它是否依然让人愿意留在身边。围绕这个朴素的问题，欧一美xx从材质、结构、手感三个维度反复打磨，把“好看”与“好用”放在同一张桌上讨论，而不是二选一。</p>
+      </div>
+      <div class="grid grid-3">
+        <article class="card reveal">
+          <img src="https://images.unsplash.com/photo-1497366216548-37526070297c?auto=format&fit=crop&w=800&q=70" alt="欧一美xx设计工作室里桌面与样品的自然光线" loading="lazy">
+          <div class="card-body">
+            <h3>克制的设计语言</h3>
+            <p>减少装饰性元素，保留结构与比例。欧一美xx的每一件作品都先回答“它解决了什么”，再讨论“它看起来如何”。这种顺序让产品经得起时间，也经得起近距离打量。</p>
+            <div class="card-foot"><span class="chip">设计理念</span><span>阅读 4 分钟</span></div>
+          </div>
+        </article>
+        <article class="card reveal">
+          <img src="https://images.unsplash.com/photo-1441986300917-64674bd600d8?auto=format&fit=crop&w=800&q=70" alt="欧一美xx线下空间中陈列的产品与访客体验" loading="lazy">
+          <div class="card-body">
+            <h3>可被触摸的质感</h3>
+            <p>材质是有记忆的。欧一美xx优先选择耐磨、可维护、随时间产生自然痕迹的面料与结构，让使用痕迹成为故事的一部分，而不是需要被遮掩的瑕疵。</p>
+            <div class="card-foot"><span class="chip">材质选择</span><span>阅读 3 分钟</span></div>
+          </div>
+        </article>
+        <article class="card reveal">
+          <img src="https://images.unsplash.com/photo-1524758631624-e2822e304c36?auto=format&fit=crop&w=800&q=70" alt="欧一美xx生活方式的日常办公与休息场景" loading="lazy">
+          <div class="card-body">
+            <h3>松弛的生活节奏</h3>
+            <p>我们并不贩卖焦虑。欧一美xx更愿意提供一种可以让呼吸慢下来的选项：少一点仪式感负担，多一点真正属于自己的时间与空间。</p>
+            <div class="card-foot"><span class="chip">生活主张</span><span>阅读 5 分钟</span></div>
+          </div>
+        </article>
+      </div>
+    </div>
+  </section>
+
+  <section class="stats" aria-labelledby="statsTitle">
+    <div class="wrap">
+      <div class="sec-head reveal" style="color:#dcefe9">
+        <span class="kicker">By Numbers</span>
+        <h2 id="statsTitle" style="color:#fff">用时间积累出来的信任</h2>
+        <p style="color:#b6d6d2">bgmbgmbgm欧一美xx不追求一夜之间的热闹，更看重每一次被使用之后留下的真实反馈。</p>
+      </div>
+      <div class="grid grid-4">
+        <div class="stat reveal"><strong>9 年</strong><span>持续打磨产品结构</span></div>
+        <div class="stat reveal"><strong>42 城</strong><span>用户体验触点覆盖</span></div>
+        <div class="stat reveal"><strong>87%</strong><span>复购与推荐意愿</span></div>
+        <div class="stat reveal"><strong>1.6 万</strong><span>条真实使用反馈</span></div>
+      </div>
+    </div>
+  </section>
+
+  <section id="products" aria-labelledby="prodTitle">
+    <div class="wrap">
+      <div class="sec-head reveal">
+        <span class="kicker">Collections</span>
+        <h2 id="prodTitle">欧一美xx的产品系列</h2>
+        <p>按照使用场景划分，而不是按流量热词堆砌。点击标签可快速筛选，也可以在上方搜索框输入关键词。</p>
+      </div>
+      <div class="filter-bar" id="filterBar" role="tablist" aria-label="产品系列筛选">
+        <button class="filter-btn active" data-filter="all">全部</button>
+        <button class="filter-btn" data-filter="daily">日常通勤</button>
+        <button class="filter-btn" data-filter="home">居家空间</button>
+        <button class="filter-btn" data-filter="travel">出行随行</button>
+        <button class="filter-btn" data-filter="gift">礼赠表达</button>
+      </div>
+      <div class="grid grid-3" id="productGrid">
+        <article class="card" data-cat="daily" data-keywords="通勤 轻量 收纳 日常">
+          <img src="https://images.unsplash.com/photo-1553062407-98eeb64c6a62?auto=format&fit=crop&w=800&q=70" alt="欧一美xx日常通勤轻量收纳系列产品展示" loading="lazy">
+          <div class="card-body">
+            <h3>轻量通勤系列</h3>
+            <p>为早晚高峰设计的分区收纳，重量控制在一杯咖啡之内。内衬耐磨、隔层可调，让手机、耳机、笔记本各归其位。</p>
+            <div class="card-foot"><span class="chip">日常通勤</span><span>¥ 268 起</span></div>
+          </div>
+        </article>
+        <article class="card" data-cat="home" data-keywords="居家 桌灯 桌面 温暖">
+          <img src="https://images.unsplash.com/photo-1507473885765-e6ed057f782c?auto=format&fit=crop&w=800&q=70" alt="欧一美xx居家桌面柔光灯与木质桌面搭配" loading="lazy">
+          <div class="card-body">
+            <h3>桌面柔光系列</h3>
+            <p>把刺眼的光换成可以久坐的亮度。欧一美xx在灯罩弧度和色温上做了多轮调整，希望深夜里看书不再是一件累人的事。</p>
+            <div class="card-foot"><span class="chip">居家空间</span><span>¥ 429 起</span></div>
+          </div>
+        </article>
+        <article class="card" data-cat="travel" data-keywords="出行 随行 折叠 便携">
+          <img src="https://images.unsplash.com/photo-1502920917128-1aa500764cbd?auto=format&fit=crop&w=800&q=70" alt="欧一美xx出行随行折叠包在旅途中的使用场景" loading="lazy">
+          <div class="card-body">
+            <h3>随行折叠系列</h3>
+            <p>能压缩进背包侧袋，也能在返程时多装下一些纪念品。一体成型结构减少了多余缝线，清洁起来也更省心。</p>
+            <div class="card-foot"><span class="chip">出行随行</span><span>¥ 198 起</span></div>
+          </div>
+        </article>
+        <article class="card" data-cat="gift" data-keywords="礼赠 表达 心意 包装">
+          <img src="https://images.unsplash.com/photo-1549465220-1a8b9238cd48?auto=format&fit=crop&w=800&q=70" alt="欧一美xx礼赠表达系列包装与手写卡片" loading="lazy">
+          <div class="card-body">
+            <h3>礼赠表达系列</h3>
+            <p>不依靠夸张的包装来制造惊喜。欧一美xx更在意拆开之后能不能被长期使用，礼盒本身也可以留下来做收纳。</p>
+            <div class="card-foot"><span class="chip">礼赠表达</span><span>¥ 328 起</span></div>
+          </div>
+        </article>
+        <article class="card" data-cat="daily" data-keywords="通勤 水杯 保温 日常">
+          <img src="https://images.unsplash.com/photo-1517256064527-09c73fc73e38?auto=format&fit=crop&w=800&q=70" alt="欧一美xx日常通勤保温水杯与办公桌面" loading="lazy">
+          <div class="card-body">
+            <h3>随身水具系列</h3>
+            <p>口径经过反复测试，既能轻松放入冰块，也方便日常刷洗。杯身涂层做了防滑处理，赶地铁时握持更稳。</p>
+            <div class="card-foot"><span class="chip">日常通勤</span><span>¥ 159 起</span></div>
+          </div>
+        </article>
+        <article class="card" data-cat="home" data-keywords="居家 收纳 织物 空间">
+          <img src="https://images.unsplash.com/photo-1616486338812-3dadae4b4ace?auto=format&fit=crop&w=800&q=70" alt="欧一美xx居家织物收纳系列在客厅中的陈列" loading="lazy">
+          <div class="card-body">
+            <h3>织物收纳系列</h3>
+            <p>柔软的形体能适应不同柜体，也不容易在小空间里显得拥挤。可拆洗设计让长期使用变得更现实。</p>
+            <div class="card-foot"><span class="chip">居家空间</span><span>¥ 139 起</span></div>
+          </div>
+        </article>
+      </div>
+      <p class="empty-tip" id="emptyTip">没有找到匹配的系列，试试“通勤”“居家”或“礼赠”等关键词。</p>
+    </div>
+  </section>
+
+  <section id="stories" aria-labelledby="storyTitle">
+    <div class="wrap">
+      <div class="sec-head reveal">
+        <span class="kicker">Real Stories</span>
+        <h2 id="storyTitle">使用欧一美xx的人，正在过怎样的生活</h2>
+        <p>我们邀请了不同城市、不同职业的使用者，聊聊他们与 bgmbgmbgm欧一美xx 相处的真实片段。这些故事没有剧本，只有日常。</p>
+      </div>
+      <div class="grid grid-2">
+        <article class="panel reveal">
+          <h3>杭州 · 林一：把通勤变成一段自己的时间</h3>
+          <p>“以前总觉得上班路上是被浪费掉的。后来换了欧一美xx的轻量通勤包，分区清楚，拿东西不用翻半天。耳机、卡包、笔记本各有位置，地铁上我可以安心听一集播客。”</p>
+          <p>林一在城西做产品运营，每天通勤单程四十分钟。她说自己并不追求极简，只是希望“东西不要互相打架”。这句话听起来普通，却恰好是欧一美xx一直在做的事。</p>
+          <div class="actions">
+            <button class="act like-btn" data-count="126"><span>♡</span> 喜欢 <strong>126</strong></button>
+            <button class="act save-btn">☆ 收藏</button>
+            <button class="act copy-btn" data-copy="https://example.com/story-linyi">⧉ 复制链接</button>
+          </div>
+        </article>
+        <article class="panel reveal">
+          <h3>成都 · 周野：一盏灯，让夜晚慢下来</h3>
+          <p>“我不喜欢家里太亮。欧一美xx的桌面柔光刚好落在书页和键盘之间，不会晃眼。现在晚上十点之后，我会把顶灯关掉，只留那盏灯，读几页书再睡。”</p>
+          <p>周野是一名自由插画师，工作时间弹性很大。他提到，欧一美xx让他重新意识到“光也是一种家具”，它决定了空间里人愿不愿意久留。</p>
+          <div class="actions">
+            <button class="act like-btn" data-count="203"><span>♡</span> 喜欢 <strong>203</strong></button>
+            <button class="act save-btn">☆ 收藏</button>
+            <button class="act copy-btn" data-copy="https://example.com/story-zhouye">⧉ 复制链接</button>
+          </div>
+        </article>
+      </div>
+      <blockquote class="quote reveal" style="margin-top:2.4rem;">“好的物件不会大声宣告自己的存在，它只是在你需要的时候，恰好在那里。”—— bgmbgmbgm欧一美xx 产品笔记</blockquote>
+    </div>
+  </section>
+
+  <section id="journal" aria-labelledby="journalTitle">
+    <div class="wrap">
+      <div class="sec-head reveal">
+        <span class="kicker">Journal</span>
+        <h2 id="journalTitle">欧一美xx观察笔记</h2>
+        <p>关于材质、空间与生活节奏的持续记录。我们用文字把设计背后的取舍讲清楚，也欢迎你在评论区留下不同意见。</p>
+      </div>
+      <div class="grid grid-3">
+        <article class="card reveal">
+          <img src="https://images.unsplash.com/photo-1493663284031-b7e3aefcae8e?auto=format&fit=crop&w=800&q=70" alt="欧一美xx观察笔记中关于织物与光线的关系" loading="lazy">
+          <div class="card-body">
+            <h3>为什么我们坚持可维护的材质</h3>
+            <p>一次性好看很容易，长期好用很难。欧一美xx在产品结构上尽量采用可替换、可清洁的方案，让维护不再是一件需要鼓起勇气的事。</p>
+            <div class="card-foot"><span class="chip">材质笔记</span><span>2026.11 · 阅读 6 分钟</span></div>
+          </div>
+        </article>
+        <article class="card reveal">
+          <img src="https://images.unsplash.com/photo-1519710164239-da123dc03ef4?auto=format&fit=crop&w=800&q=70" alt="欧一美xx观察笔记中的小空间整理方法" loading="lazy">
+          <div class="card-body">
+            <h3>小空间里，如何让物品各得其所</h3>
+            <p>收纳不是把东西藏起来，而是让取用变得顺手。我们整理了三个真实户型中的调整思路，其中有一个共同点：先减量，再谈结构。</p>
+            <div class="card-foot"><span class="chip">空间笔记</span><span>2026.10 · 阅读 5 分钟</span></div>
+          </div>
+        </article>
+        <article class="card reveal">
+          <img src="https://images.unsplash.com/photo-1484101403633-562f891dc89a?auto=format&fit=crop&w=800&q=70" alt="欧一美xx观察笔记中关于日常节奏的户外场景" loading="lazy">
+          <div class="card-body">
+            <h3>松弛感不是躺平，是节奏可控</h3>
+            <p>真正的松弛来自对节奏的掌控。欧一美xx在用户调研中发现，那些状态稳定的人，往往都有固定的整理和休息习惯，而不是靠临时补救。</p>
+            <div class="card-foot"><span class="chip">生活笔记</span><span>2026.09 · 阅读 7 分钟</span></div>
+          </div>
+        </article>
+      </div>
+      <div class="panel reveal" style="margin-top:1.6rem;">
+        <h3 style="margin-top:0;">读者评论</h3>
+        <p style="color:var(--ink-soft);font-size:.9rem;">对欧一美xx的观察笔记有不同看法？我们保留每一条认真写下的反馈。</p>
+        <button class="act" id="commentToggle" aria-expanded="false">展开 3 条评论 ▾</button>
+        <div id="commentBox" style="display:none;margin-top:1rem;">
+          <p><strong>@晓风：</strong>“可维护”这个词很打动我，很多产品说明书里根本不提清洁。</p>
+          <p><strong>@阿禾：</strong>小空间那篇很实用，尤其是先减量再谈收纳，我照着做了确实不一样。</p>
+          <p><strong>@南岸：</strong>希望欧一美xx多讲讲材质测试的过程，想看到更具体的数据。</p>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <section id="faq" aria-labelledby="faqTitle">
+    <div class="wrap" style="max-width:900px;">
+      <div class="sec-head reveal">
+        <span class="kicker">FAQ</span>
+        <h2 id="faqTitle">关于欧一美xx，你可能想知道</h2>
+      </div>
+      <div class="reveal">
+        <div class="faq-item">
+          <button class="faq-q" aria-expanded="false">bgmbgmbgm欧一美xx主要面向什么样的人？<span class="mark">+</span></button>
+          <div class="faq-a"><p>面向重视日常质感、愿意为长期使用做一点取舍的人。我们不预设年龄和职业，更看重对“好用”与“耐看”有真实需求的使用者。</p></div>
+        </div>
+        <div class="faq-item">
+          <button class="faq-q" aria-expanded="false">产品材质如何维护？<span class="mark">+</span></button>
+          <div class="faq-a"><p>欧一美xx在每件产品的随附说明中标注了清洁方式。织物类建议中性洗涤剂轻揉、阴干；硬质表面避免强酸强碱，日常用微湿软布擦拭即可。</p></div>
+        </div>
+        <div class="faq-item">
+          <button class="faq-q" aria-expanded="false">线上看到的产品和实物色差大吗？<span class="mark">+</span></button>
+          <div class="faq-a"><p>我们尽量在不同光线下校准主图，但屏幕显示仍可能存在细微差异。如果不确定，可通过页面下方入口提交问题，我们提供实物细节参考。</p></div>
+        </div>
+        <div class="faq-item">
+          <button class="faq-q" aria-expanded="false">是否支持长期使用后的维护服务？<span class="mark">+</span></button>
+          <div class="faq-a"><p>支持。欧一美xx为部分系列提供可替换配件与维护建议，具体以产品页标注为准。我们更希望延长使用周期，而不是鼓励频繁更换。</p></div>
+        </div>
+        <div class="faq-item">
+          <button class="faq-q" aria-expanded="false">如何向欧一美xx投稿或反馈？<span class="mark">+</span></button>
+          <div class="faq-a"><p>你可以通过“加入我们”区域的反馈入口提交内容。我们会逐条阅读，并在必要时回复。真实使用场景是我们最看重的素材来源。</p></div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <section id="join" aria-labelledby="joinTitle">
+    <div class="wrap">
+      <div class="subscribe reveal">
+        <div>
+          <h2 id="joinTitle">和欧一美xx保持联系</h2>
+          <p>不定期分享产品笔记、使用场景与线下体验信息。我们不会频繁打扰，也不会把你的邮箱交给第三方。</p>
+        </div>
+        <div>
+          <form class="sub-form" id="subForm">
+            <input type="email" id="subEmail" placeholder="你的邮箱地址" aria-label="邮箱地址" required>
+            <button type="submit">订阅</button>
+          </form>
+          <p style="font-size:.82rem;color:#cfe4e1;margin-top:.8rem;">订阅即表示你同意接收 bgmbgmbgm欧一美xx 的更新信息。</p>
+        </div>
+      </div>
+    </div>
+  </section>
+
+</main>
+
+<footer>
+  <div class="wrap">
+    <div class="foot-grid">
+      <div>
+        <h3>bgmbgmbgm欧一美xx</h3>
+        <p>以克制设计回应日常需求，让好用的东西被长期留在身边。欧一美xx，陪你把生活过成自己的样子。</p>
+      </div>
+      <div>
+        <h3>快速导航</h3>
+        <ul>
+          <li><a href="#brand">品牌主张</a></li>
+          <li><a href="#products">产品系列</a></li>
+          <li><a href="#stories">真实故事</a></li>
+          <li><a href="#journal">观察笔记</a></li>
+        </ul>
+      </div>
+      <div>
+        <h3>支持</h3>
+        <ul>
+          <li><a href="#faq">常见问答</a></li>
+          <li><a href="#join">订阅与反馈</a></li>
+          <li><a href="#products">系列筛选</a></li>
+          <li><a href="#main">回到顶部</a></li>
+        </ul>
+      </div>
+      <div>
+        <h3>关注我们</h3>
+        <ul>
+          <li><a href="#join">内容更新</a></li>
+          <li><a href="#stories">使用者故事</a></li>
+          <li><a href="#journal">观察笔记</a></li>
+        </ul>
+      </div>
+    </div>
+    <div class="foot-bottom">
+      <span>© 2026 bgmbgmbgm欧一美xx · 保留所有权利</span>
+      <span>内容为品牌展示用途，更新于 2026 年 12 月</span>
+    </div>
+  </div>
+</footer>
+
+<button id="toTop" aria-label="回到顶部">↑</button>
+<div class="toast" id="toast" role="status" aria-live="polite"></div>
+
+<script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@type": "Brand",
+  "name": "bgmbgmbgm欧一美xx",
+  "alternateName": "欧一美xx",
+  "description": "bgmbgmbgm欧一美xx官方品牌站，呈现产品理念、生活主张与真实故事，传递自信、松弛、有态度的当代审美方式。",
+  "slogan": "把日常过成有主张的样子",
+  "url": "https://example.com",
+  "sameAs": ["https://example.com/journal"]
+}
+</script>
+
+<script>
+(function(){
+  var nav = document.getElementById('navLinks');
+  var burger = document.getElementById('burger');
+  burger.addEventListener('click', function(){
+    var open = nav.classList.toggle('open');
+    burger.setAttribute('aria-expanded', open ? 'true' : 'false');
+    burger.textContent = open ? '✕' : '☰';
+  });
+  nav.querySelectorAll('a').forEach(function(a){
+    a.addEventListener('click', function(){
+      if(nav.classList.contains('open')){
+        nav.classList.remove('open');
+        burger.setAttribute('aria-expanded','false');
+        burger.textContent = '☰';
+      }
+    });
+  });
+
+  function toast(msg){
+    var t = document.getElementById('toast');
+    t.textContent = msg;
+    t.classList.add('show');
+    clearTimeout(t._timer);
+    t._timer = setTimeout(function(){ t.classList.remove('show'); }, 2200);
+  }
+
+  /* 产品筛选 + 搜索 */
+  var filterBtns = document.querySelectorAll('.filter-btn');
+  var cards = document.querySelectorAll('#productGrid .card');
+  var emptyTip = document.getElementById('emptyTip');
+  var searchInput = document.getElementById('searchInput');
+  var searchBtn = document.getElementById('searchBtn');
+  var currentFilter = 'all';
+
+  function applyFilter(){
+    var q = (searchInput.value || '').trim().toLowerCase();
+    var shown = 0;
+    cards.forEach(function(card){
+      var cat = card.getAttribute('data-cat');
+      var kw = (card.getAttribute('data-keywords') || '') + ' ' + card.textContent.toLowerCase();
+      var matchCat = (currentFilter === 'all' || cat === currentFilter);
+      var matchText = (!q || kw.indexOf(q) !== -1);
+      if(matchCat && matchText){ card.style.display = ''; shown++; }
+      else { card.style.display = 'none'; }
+    });
+    emptyTip.style.display = shown === 0 ? 'block' : 'none';
+  }
+
+  filterBtns.forEach(function(btn){
+    btn.addEventListener('click', function(){
+      filterBtns.forEach(function(b){ b.classList.remove('active'); });
+      btn.classList.add('active');
+      currentFilter = btn.getAttribute('data-filter');
+      applyFilter();
+    });
+  });
+
+  function doSearch(){
+    var q = (searchInput.value || '').trim();
+    if(!q){ applyFilter(); toast('已显示全部系列'); return; }
+    applyFilter();
+    var any = Array.prototype.some.call(cards, function(c){ return c.style.display !== 'none'; });
+    toast(any ? '已为你筛选相关系列' : '暂未找到“' + q + '”，换个关键词试试');
+  }
+  searchBtn.addEventListener('click', doSearch);
+  searchInput.addEventListener('input', applyFilter);
+
+  /* 点赞 */
+  document.querySelectorAll('.like-btn').forEach(function(btn){
+    btn.addEventListener('click', function(){
+      var strong = btn.querySelector('strong');
+      var n = parseInt(strong.textContent, 10);
+      var liked = btn.classList.toggle('liked');
+      strong.textContent = liked ? n + 1 : n - 1;
+      btn.querySelector('span').textContent = liked ? '♥' : '♡';
+      toast(liked ? '感谢你的喜欢' : '已取消喜欢');
+    });
+  });
+
+  /* 收藏 */
+  document.querySelectorAll('.save-btn').forEach(function(btn){
+    btn.addEventListener('click', function(){
+      var saved = btn.classList.toggle('saved');
+      btn.textContent = saved ? '★ 已收藏' : '☆ 收藏';
+      toast(saved ? '已加入收藏' : '已取消收藏');
+    });
+  });
+
+  /* 复制 */
+  document.querySelectorAll('.copy-btn').forEach(function(btn){
+    btn.addEventListener('click', function(){
+      var text = btn.getAttribute('data-copy') || location.href;
+      if(navigator.clipboard && navigator.clipboard.writeText){
+        navigator.clipboard.writeText(text).then(function(){ toast('链接已复制'); })
+        .catch(function(){ toast('复制失败，请手动复制'); });
+      } else {
+        toast('链接：' + text);
+      }
+    });
+  });
+
+  /* 评论展开 */
+  var commentToggle = document.getElementById('commentToggle');
+  var commentBox = document.getElementById('commentBox');
+  if(commentToggle){
+    commentToggle.addEventListener('click', function(){
+      var open = commentBox.style.display === 'none';
+      commentBox.style.display = open ? 'block' : 'none';
+      commentToggle.setAttribute('aria-expanded', open ? 'true' : 'false');
+      commentToggle.textContent = open ? '收起评论 ▴' : '展开 3 条评论 ▾';
+    });
+  }
+
+  /* FAQ */
+  document.querySelectorAll('.faq-q').forEach(function(q){
+    q.addEventListener('click', function(){
+      var item = q.parentElement;
+      var a = item.querySelector('.faq-a');
+      var open = item.classList.toggle('open');
+      q.setAttribute('aria-expanded', open ? 'true' : 'false');
+      a.style.maxHeight = open ? a.scrollHeight + 'px' : '0px';
+    });
+  });
+
+  /* 订阅 */
+  var subForm = document.getElementById('subForm');
+  subForm.addEventListener('submit', function(e){
+    e.preventDefault();
+    var email = document.getElementById('subEmail').value.trim();
+    var ok = /^[^\s@]+@[^\s@]+\.[^\s@]+$/.test(email);
+    if(!ok){ toast('请输入有效的邮箱地址'); return; }
+    toast('订阅成功，感谢关注欧一美xx');
+    subForm.reset();
+  });
+
+  /* 回到顶部 */
+  var toTop = document.getElementById('toTop');
+  window.addEventListener('scroll', function(){
+    if(window.scrollY > 480){ toTop.classList.add('show'); }
+    else { toTop.classList.remove('show'); }
+  });
+  toTop.addEventListener('click', function(){
+    window.scrollTo({top:0, behavior:'smooth'});
+  });
+
+  /* 滚动显现 */
+  if('IntersectionObserver' in window){
+    var io = new IntersectionObserver(function(entries){
+      entries.forEach(function(en){
+        if(en.isIntersecting){ en.target.classList.add('in'); io.unobserve(en.target); }
+      });
+    }, {threshold:0.12});
+    document.querySelectorAll('.reveal').forEach(function(el){ io.observe(el); });
+  } else {
+    document.querySelectorAll('.reveal').forEach(function(el){ el.classList.add('in'); });
+  }
+})();
+</script>
+</body>
+</html>
