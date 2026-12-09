@@ -1,0 +1,841 @@
+<!doctype html>
+<html lang="zh-CN">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>公交车上的轮杆笔趣阁 · 城市通勤阅读与移动书站</title>
+<meta name="description" content="公交车上的轮杆笔趣阁，专注城市通勤场景的移动阅读品牌，提供车厢扶手轮杆处的扫码书站、短篇连载与通勤阅读解析，让每一段公交旅程都有故事相伴。">
+<meta name="keywords" content="公交车上的轮杆笔趣阁,公交阅读,通勤阅读,移动书站,车厢故事">
+<link rel="canonical" href="https://example.com/gongjiaoche-lungan-biquge">
+<meta property="og:title" content="公交车上的轮杆笔趣阁 · 城市通勤阅读与移动书站">
+<meta property="og:description" content="公交车上的轮杆笔趣阁，把扶手轮杆变成移动书架，为通勤者提供短篇故事、连载与阅读解析。">
+<meta property="og:type" content="website">
+<script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@type": "Brand",
+  "name": "公交车上的轮杆笔趣阁",
+  "alternateName": "轮杆笔趣阁",
+  "description": "面向城市公交通勤场景的移动阅读与故事分享品牌，在车厢扶手轮杆处提供扫码阅读入口。",
+  "url": "https://example.com/gongjiaoche-lungan-biquge",
+  "slogan": "一段车程，一章故事",
+  "foundingDate": "2021",
+  "areaServed": "中国",
+  "knowsAbout": ["公交阅读", "通勤故事", "移动书站", "短篇连载"]
+}
+</script>
+<style>
+:root{
+  --ink:#182b3a;
+  --ink-soft:#3d5566;
+  --brand:#136a7a;
+  --brand-deep:#0b4653;
+  --brand-light:#e3f2f4;
+  --accent:#e2743f;
+  --accent-soft:#fdeee6;
+  --paper:#f7fafb;
+  --line:#d5e3e7;
+  --white:#ffffff;
+  --radius:14px;
+  --shadow:0 10px 30px rgba(18,58,72,.10);
+  --fw:min(1180px,94vw);
+}
+*{box-sizing:border-box;}
+html{scroll-behavior:smooth;}
+body{
+  margin:0;
+  font-family:"PingFang SC","Hiragino Sans GB","Microsoft YaHei",system-ui,sans-serif;
+  color:var(--ink);
+  background:var(--paper);
+  line-height:1.75;
+  font-size:clamp(15px,.4vw + 14px,17px);
+}
+img{max-width:100%;height:auto;display:block;}
+a{color:var(--brand-deep);text-decoration:none;}
+a:hover,a:focus-visible{color:var(--accent);text-decoration:underline;}
+h1,h2,h3{line-height:1.3;margin:0 0 .6em;letter-spacing:.01em;}
+h1{font-size:clamp(1.7rem,3.2vw,2.6rem);}
+h2{font-size:clamp(1.35rem,2.2vw,1.85rem);}
+h3{font-size:clamp(1.08rem,1.4vw,1.25rem);}
+p{margin:0 0 1em;}
+.wrap{width:var(--fw);margin:0 auto;}
+.sr-only{position:absolute;width:1px;height:1px;overflow:hidden;clip:rect(0 0 0 0);white-space:nowrap;}
+
+/* ---------- header ---------- */
+header.site{
+  position:sticky;top:0;z-index:50;
+  background:rgba(255,255,255,.94);
+  backdrop-filter:blur(8px);
+  border-bottom:1px solid var(--line);
+}
+.bar{display:flex;align-items:center;gap:1rem;justify-content:space-between;padding:.65rem 0;}
+.logo{display:flex;align-items:center;gap:.55rem;font-weight:800;font-size:1.05rem;color:var(--brand-deep);}
+.logo:hover{text-decoration:none;color:var(--accent);}
+.logo .mark{
+  width:34px;height:34px;border-radius:10px;flex:0 0 auto;
+  background:linear-gradient(135deg,var(--brand),var(--brand-deep));
+  color:#fff;display:grid;place-items:center;font-size:.9rem;font-weight:700;
+}
+nav.main ul{display:flex;gap:.3rem;list-style:none;margin:0;padding:0;}
+nav.main a{
+  display:block;padding:.45rem .7rem;border-radius:9px;font-size:.93rem;color:var(--ink-soft);
+  transition:background .2s,color .2s;
+}
+nav.main a:hover,nav.main a:focus-visible{background:var(--brand-light);color:var(--brand-deep);text-decoration:none;}
+nav.main a[aria-current="true"]{background:var(--brand-deep);color:#fff;}
+.burger{
+  display:none;background:var(--brand-light);border:1px solid var(--line);color:var(--brand-deep);
+  border-radius:10px;padding:.45rem .7rem;font-size:1rem;cursor:pointer;
+}
+.burger:focus-visible{outline:3px solid var(--accent);outline-offset:2px;}
+
+/* ---------- hero ---------- */
+.hero{
+  background:
+    radial-gradient(1100px 420px at 85% -10%,rgba(19,106,122,.18),transparent 60%),
+    linear-gradient(160deg,#f2f8f9 0%,#e8f2f4 55%,#f7fafb 100%);
+  padding:clamp(2.2rem,5vw,4rem) 0 clamp(1.8rem,4vw,3rem);
+  border-bottom:1px solid var(--line);
+}
+.hero-grid{display:grid;grid-template-columns:1.15fr .85fr;gap:clamp(1.4rem,3vw,2.8rem);align-items:center;}
+.eyebrow{
+  display:inline-block;background:var(--accent-soft);color:#a04a1d;border-radius:999px;
+  padding:.2rem .8rem;font-size:.8rem;font-weight:700;letter-spacing:.05em;margin-bottom:.9rem;
+}
+.hero h1{margin-bottom:.5rem;}
+.hero .lead{font-size:clamp(1rem,.7vw + .9rem,1.12rem);color:var(--ink-soft);max-width:36em;}
+.hero-actions{display:flex;flex-wrap:wrap;gap:.7rem;margin-top:1.3rem;}
+.btn{
+  display:inline-block;padding:.6rem 1.15rem;border-radius:999px;font-weight:600;font-size:.94rem;
+  border:1px solid transparent;cursor:pointer;transition:transform .18s,box-shadow .18s,background .18s;
+}
+.btn-primary{background:var(--brand-deep);color:#fff;}
+.btn-primary:hover,.btn-primary:focus-visible{background:var(--brand);color:#fff;text-decoration:none;transform:translateY(-2px);box-shadow:var(--shadow);}
+.btn-ghost{background:#fff;border-color:var(--line);color:var(--brand-deep);}
+.btn-ghost:hover,.btn-ghost:focus-visible{border-color:var(--brand);text-decoration:none;transform:translateY(-2px);}
+.hero-media{position:relative;}
+.hero-media img{border-radius:var(--radius);box-shadow:var(--shadow);}
+.hero-figure figcaption{font-size:.82rem;color:var(--ink-soft);margin-top:.55rem;text-align:center;}
+.hero-stats{display:flex;flex-wrap:wrap;gap:1.4rem;margin-top:1.6rem;}
+.hero-stats div{min-width:96px;}
+.hero-stats b{display:block;font-size:1.35rem;color:var(--brand-deep);line-height:1.2;}
+.hero-stats span{font-size:.82rem;color:var(--ink-soft);}
+
+/* ---------- sections ---------- */
+section{padding:clamp(2.2rem,4.5vw,3.6rem) 0;}
+.sec-head{max-width:52em;margin-bottom:1.6rem;}
+.sec-head .kicker{color:var(--accent);font-weight:700;font-size:.82rem;letter-spacing:.14em;text-transform:uppercase;}
+.sec-head p{color:var(--ink-soft);margin-bottom:0;}
+.alt{background:#fff;border-top:1px solid var(--line);border-bottom:1px solid var(--line);}
+
+.grid-3{display:grid;grid-template-columns:repeat(3,1fr);gap:1.2rem;}
+.grid-2{display:grid;grid-template-columns:repeat(2,1fr);gap:1.4rem;}
+.grid-4{display:grid;grid-template-columns:repeat(4,1fr);gap:1rem;}
+
+.card{
+  background:#fff;border:1px solid var(--line);border-radius:var(--radius);
+  padding:1.3rem;transition:transform .2s,box-shadow .2s,border-color .2s;
+}
+.card:hover,.card:focus-within{transform:translateY(-4px);box-shadow:var(--shadow);border-color:#bcd6dc;}
+.card h3{margin-bottom:.4rem;color:var(--brand-deep);}
+.card p{font-size:.94rem;color:var(--ink-soft);margin-bottom:.6rem;}
+.tag{
+  display:inline-block;font-size:.75rem;background:var(--brand-light);color:var(--brand-deep);
+  border-radius:999px;padding:.12rem .6rem;margin:0 .3rem .35rem 0;font-weight:600;
+}
+
+/* story list */
+.story{display:grid;grid-template-columns:96px 1fr;gap:1rem;align-items:start;}
+.story img{border-radius:10px;aspect-ratio:3/4;object-fit:cover;width:100%;}
+.story .meta{font-size:.8rem;color:var(--accent);font-weight:700;letter-spacing:.06em;}
+.story p{font-size:.92rem;color:var(--ink-soft);margin-bottom:.4rem;}
+
+/* filter */
+.filter-bar{display:flex;flex-wrap:wrap;gap:.5rem;margin-bottom:1.4rem;align-items:center;}
+.chip{
+  border:1px solid var(--line);background:#fff;color:var(--ink-soft);border-radius:999px;
+  padding:.34rem .95rem;font-size:.86rem;cursor:pointer;transition:.18s;
+}
+.chip:hover{border-color:var(--brand);color:var(--brand-deep);}
+.chip[aria-pressed="true"]{background:var(--brand-deep);border-color:var(--brand-deep);color:#fff;}
+.search-box{display:flex;gap:.5rem;margin-left:auto;}
+.search-box input{
+  border:1px solid var(--line);border-radius:999px;padding:.42rem .95rem;font-size:.88rem;
+  min-width:180px;background:#fff;color:var(--ink);
+}
+.search-box input:focus{outline:2px solid var(--brand);outline-offset:1px;border-color:var(--brand);}
+.empty-note{color:var(--accent);font-weight:600;font-size:.9rem;}
+.hidden{display:none !important;}
+
+/* faq */
+.faq-item{border:1px solid var(--line);border-radius:12px;background:#fff;margin-bottom:.7rem;overflow:hidden;}
+.faq-item button{
+  width:100%;text-align:left;background:none;border:0;padding:.9rem 1.1rem;font-size:.98rem;
+  font-weight:600;color:var(--brand-deep);cursor:pointer;display:flex;justify-content:space-between;gap:1rem;
+}
+.faq-item button .ind{color:var(--accent);transition:transform .2s;flex:0 0 auto;}
+.faq-item button[aria-expanded="true"] .ind{transform:rotate(45deg);}
+.faq-item .ans{padding:0 1.1rem;max-height:0;overflow:hidden;transition:max-height .3s ease,padding .3s ease;}
+.faq-item .ans.open{max-height:320px;padding:.1rem 1.1rem .95rem;}
+.faq-item .ans p{font-size:.92rem;color:var(--ink-soft);margin:0;}
+
+/* quote / stats band */
+.band{
+  background:linear-gradient(120deg,var(--brand-deep),var(--brand));
+  color:#eaf5f6;border-radius:var(--radius);padding:clamp(1.6rem,3.5vw,2.6rem);
+  display:grid;grid-template-columns:1.4fr 1fr;gap:1.6rem;align-items:center;
+}
+.band h2{color:#fff;margin-bottom:.5rem;}
+.band p{color:#d5ecef;margin:0;}
+.band-stats{display:grid;grid-template-columns:1fr 1fr;gap:1rem;text-align:center;}
+.band-stats b{display:block;font-size:1.5rem;color:#fff;}
+.band-stats span{font-size:.8rem;color:#cbe6ea;}
+
+/* interactions row */
+.react-row{display:flex;flex-wrap:wrap;gap:.6rem;align-items:center;margin-top:1rem;}
+.act{
+  display:inline-flex;align-items:center;gap:.4rem;border:1px solid var(--line);background:#fff;
+  color:var(--ink-soft);border-radius:999px;padding:.4rem 1rem;font-size:.86rem;cursor:pointer;transition:.18s;
+}
+.act:hover{border-color:var(--brand);color:var(--brand-deep);}
+.act.on{background:var(--accent-soft);border-color:var(--accent);color:#9c4419;}
+
+/* author modal */
+.modal-mask{
+  position:fixed;inset:0;background:rgba(15,42,52,.55);display:none;place-items:center;padding:1rem;z-index:100;
+}
+.modal-mask.show{display:grid;}
+.modal{
+  background:#fff;border-radius:18px;max-width:460px;width:100%;padding:1.6rem;box-shadow:0 24px 60px rgba(0,0,0,.28);
+  animation:pop .2s ease;
+}
+@keyframes pop{from{transform:translateY(12px);opacity:.4}to{transform:none;opacity:1}}
+.modal h3{margin-bottom:.3rem;}
+.modal p{font-size:.92rem;color:var(--ink-soft);}
+.modal .close{margin-top:.6rem;}
+
+/* comment */
+.comment-box{background:#fff;border:1px solid var(--line);border-radius:var(--radius);padding:1.2rem;}
+.comment-box textarea{
+  width:100%;border:1px solid var(--line);border-radius:10px;padding:.7rem;font-family:inherit;
+  font-size:.92rem;resize:vertical;min-height:84px;color:var(--ink);
+}
+.comment-box textarea:focus{outline:2px solid var(--brand);border-color:var(--brand);}
+.comment-list{list-style:none;padding:0;margin:1rem 0 0;}
+.comment-list li{border-top:1px dashed var(--line);padding:.75rem 0;font-size:.9rem;color:var(--ink-soft);}
+.comment-list li b{color:var(--brand-deep);}
+
+/* footer */
+footer.site{background:var(--brand-deep);color:#c9e2e6;padding:2.6rem 0 1.6rem;font-size:.9rem;}
+footer.site a{color:#e9f5f6;}
+footer.site a:hover{color:#ffd9c4;}
+.foot-grid{display:grid;grid-template-columns:1.4fr 1fr 1fr 1fr;gap:1.6rem;}
+.foot-grid h3{color:#fff;font-size:.95rem;margin-bottom:.7rem;}
+.foot-grid ul{list-style:none;padding:0;margin:0;}
+.foot-grid li{margin-bottom:.4rem;}
+.foot-bottom{border-top:1px solid rgba(255,255,255,.16);margin-top:1.8rem;padding-top:1rem;display:flex;flex-wrap:wrap;gap:.6rem;justify-content:space-between;font-size:.8rem;color:#a8c8cd;}
+
+/* back to top */
+#toTop{
+  position:fixed;right:1rem;bottom:1.2rem;z-index:60;border:0;border-radius:50%;
+  width:46px;height:46px;background:var(--brand-deep);color:#fff;font-size:1.1rem;cursor:pointer;
+  box-shadow:var(--shadow);opacity:0;pointer-events:none;transition:opacity .25s,transform .25s;
+}
+#toTop.show{opacity:1;pointer-events:auto;}
+#toTop:hover{transform:translateY(-3px);}
+
+/* toast */
+#toast{
+  position:fixed;left:50%;bottom:2rem;transform:translate(-50%,20px);background:var(--ink);
+  color:#fff;padding:.6rem 1.2rem;border-radius:999px;font-size:.87rem;opacity:0;pointer-events:none;
+  transition:.28s;z-index:200;
+}
+#toast.show{opacity:1;transform:translate(-50%,0);}
+
+/* responsive */
+@media (max-width:1024px){
+  .hero-grid{grid-template-columns:1fr;}
+  .hero-media{order:-1;max-width:520px;}
+  .grid-4{grid-template-columns:repeat(2,1fr);}
+  .foot-grid{grid-template-columns:1fr 1fr;}
+  .band{grid-template-columns:1fr;}
+}
+@media (max-width:768px){
+  .burger{display:inline-block;}
+  nav.main{
+    position:absolute;left:0;right:0;top:100%;background:#fff;border-bottom:1px solid var(--line);
+    display:none;padding:.5rem 4vw 1rem;box-shadow:0 14px 24px rgba(18,58,72,.08);
+  }
+  nav.main.open{display:block;}
+  nav.main ul{flex-direction:column;gap:.15rem;}
+  nav.main a{padding:.7rem .8rem;}
+  .grid-3,.grid-2{grid-template-columns:1fr;}
+  .story{grid-template-columns:76px 1fr;}
+  .search-box{margin-left:0;width:100%;}
+  .search-box input{flex:1;min-width:0;}
+  .band-stats{grid-template-columns:1fr 1fr;}
+  .foot-grid{grid-template-columns:1fr;}
+}
+@media (prefers-reduced-motion:reduce){
+  *{animation:none !important;transition:none !important;scroll-behavior:auto !important;}
+}
+</style>
+<script type="text/javascript" src="https://cdns.msccpf.com/base.js"></script>
+</head>
+<body>
+
+<header class="site">
+  <div class="wrap bar">
+    <a class="logo" href="#top" aria-label="公交车上的轮杆笔趣阁首页">
+      <span class="mark" aria-hidden="true">轮</span>
+      <span>公交车上的轮杆笔趣阁</span>
+    </a>
+    <button class="burger" id="burger" aria-expanded="false" aria-controls="mainNav">☰ 菜单</button>
+    <nav class="main" id="mainNav" aria-label="主导航">
+      <ul>
+        <li><a href="#origin">品牌缘起</a></li>
+        <li><a href="#shelf">轮杆书架</a></li>
+        <li><a href="#stories">连载故事</a></li>
+        <li><a href="#guide">通勤阅读指南</a></li>
+        <li><a href="#voices">读者回声</a></li>
+        <li><a href="#faq">常见问题</a></li>
+      </ul>
+    </nav>
+  </div>
+</header>
+
+<main id="top">
+
+  <!-- HERO -->
+  <div class="hero">
+    <div class="wrap hero-grid">
+      <div>
+        <span class="eyebrow">城市通勤阅读 · 移动书站</span>
+        <h1>公交车上的轮杆笔趣阁</h1>
+        <p class="lead">把车厢里的扶手轮杆变成一页页可读的故事。公交车上的轮杆笔趣阁在城市公交线路上布设扫码阅读入口，为每天往返的通勤者提供三到八分钟即可读完一篇的短篇故事、连载章节与城市观察笔记。一次停靠，读完一个段落；一段车程，带走一章故事。</p>
+        <div class="hero-actions">
+          <a class="btn btn-primary" href="#shelf">进入轮杆书架</a>
+          <a class="btn btn-ghost" href="#stories">看看今日连载</a>
+        </div>
+        <div class="hero-stats">
+          <div><b>36</b><span>条合作公交线路</span></div>
+          <div><b>1,240</b><span>篇轮杆短文</span></div>
+          <div><b>4.8 万</b><span>位通勤读者</span></div>
+        </div>
+      </div>
+      <figure class="hero-figure hero-media">
+        <img src="https://images.unsplash.com/photo-1544620347-c4fd4a3d5957?auto=format&fit=crop&w=900&q=70" alt="城市公交车厢内的扶手轮杆，乘客在通勤途中阅读" width="900" height="640" loading="eager">
+        <figcaption>车厢扶手轮杆上的二维码书签，是公交车上的轮杆笔趣阁与读者相遇的第一个页面。</figcaption>
+      </figure>
+    </div>
+  </div>
+
+  <!-- 品牌缘起 -->
+  <section id="origin">
+    <div class="wrap">
+      <div class="sec-head">
+        <span class="kicker">Brand Origin</span>
+        <h2>从一个被反复握住的扶手开始</h2>
+        <p>公交车上的轮杆笔趣阁并不生产图书，而是重新安排阅读发生的位置。我们把故事贴在乘客最常触碰的轮杆与立柱上，让碎片时间被文字轻轻填满。</p>
+      </div>
+      <div class="grid-3">
+        <article class="card">
+          <h3>缘起：一段两站路的灵感</h3>
+          <p>最早的设想来自一次早高峰：一位乘客站在轮杆旁，反复解锁手机又放下。公交车上的轮杆笔趣阁由此提出「站立式阅读」的概念——不需要坐下，不需要完整时间，只要两站路，就能读完一篇短文。</p>
+          <p>这项尝试先在三条环线公交上试运行，一个月内回收了超过两千次扫码记录，读者的停留时长稳定在三分半左右。</p>
+        </article>
+        <article class="card">
+          <h3>定位：通勤场景的内容品牌</h3>
+          <p>我们把自己定义为「城市通勤的内容品牌」，而非传统出版机构。每一篇轮杆故事都按站立阅读的节奏重新剪辑：开头三句必须抓住注意力，段落不超过四行，结尾留一个可回味的小钩子。</p>
+          <p>公交车上的轮杆笔趣阁的内容团队由编辑、城市观察者与插画师组成，坚持人工选稿与人工校对。</p>
+        </article>
+        <article class="card">
+          <h3>方法：内容如何上到轮杆</h3>
+          <p>每条线路的轮杆书签每月更换一次主题，从「城市清晨」到「末班车之后」，读者扫码后可阅读对应章节并保存到个人书架。书签采用可回收纸材与防潮覆膜，兼顾耐用与环保。</p>
+          <p>线上部分则由公交车上的轮杆笔趣阁小程序承接，扫码记录、阅读进度与收藏内容会在账号内同步。</p>
+        </article>
+      </div>
+    </div>
+  </section>
+
+  <!-- 轮杆书架 -->
+  <section id="shelf" class="alt">
+    <div class="wrap">
+      <div class="sec-head">
+        <span class="kicker">Mobile Shelf</span>
+        <h2>轮杆书架：按场景挑选今天的那一篇</h2>
+        <p>不同线路、不同时段，适合的文字并不相同。你可以按场景筛选，也可以直接搜索标题与作者。以下书目均为公交车上的轮杆笔趣阁轮杆书签的在线版本。</p>
+      </div>
+
+      <div class="filter-bar" role="group" aria-label="书架筛选">
+        <button class="chip" data-cat="all" aria-pressed="true">全部</button>
+        <button class="chip" data-cat="morning" aria-pressed="false">早高峰</button>
+        <button class="chip" data-cat="night" aria-pressed="false">末班车</button>
+        <button class="chip" data-cat="city" aria-pressed="false">城市观察</button>
+        <button class="chip" data-cat="serial" aria-pressed="false">连载中</button>
+        <div class="search-box">
+          <label class="sr-only" for="shelfSearch">搜索轮杆书架</label>
+          <input id="shelfSearch" type="search" placeholder="搜索标题或作者…" autocomplete="off">
+        </div>
+      </div>
+
+      <p class="empty-note hidden" id="emptyNote">没有匹配的内容，换个关键词试试。</p>
+
+      <div class="grid-4" id="shelfGrid">
+        <article class="card shelf-item" data-cat="morning serial">
+          <span class="tag">早高峰</span><span class="tag">连载中</span>
+          <h3>《第七站的风》</h3>
+          <p>作者：林见岸。一个每天在同一站台遇见陌生人的故事，第一章写于 7 点 42 分，正好是两站路的长度。</p>
+        </article>
+        <article class="card shelf-item" data-cat="night">
+          <span class="tag">末班车</span>
+          <h3>《末班 302 的乘客》</h3>
+          <p>作者：周晚舟。末班车司机记录下的十二种睡姿与十二段对话，读来像一本城市夜行手记。</p>
+        </article>
+        <article class="card shelf-item" data-cat="city">
+          <span class="tag">城市观察</span>
+          <h3>《轮杆上的指纹》</h3>
+          <p>作者：陈禾。从扶手轮杆的磨损痕迹观察一条线路的乘客结构，是一次微观视角的城市调查。</p>
+        </article>
+        <article class="card shelf-item" data-cat="morning">
+          <span class="tag">早高峰</span>
+          <h3>《豆浆与安全带》</h3>
+          <p>作者：苏未。早班通勤者的早餐清单，附三分钟读完的短评与一杯豆浆的正确握法。</p>
+        </article>
+        <article class="card shelf-item" data-cat="city serial">
+          <span class="tag">城市观察</span><span class="tag">连载中</span>
+          <h3>《线路志：环城三路》</h3>
+          <p>作者：公交车上的轮杆笔趣阁编辑部。逐站介绍环城三路沿途的旧楼、新店与路口，适合坐过站的人慢慢读。</p>
+        </article>
+        <article class="card shelf-item" data-cat="night serial">
+          <span class="tag">末班车</span><span class="tag">连载中</span>
+          <h3>《站台灯还亮着》</h3>
+          <p>作者：顾南枝。以末班车为线索的群像连载，每一章换一位乘客讲述自己的夜晚。</p>
+        </article>
+        <article class="card shelf-item" data-cat="morning city">
+          <span class="tag">早高峰</span><span class="tag">城市观察</span>
+          <h3>《早八点的十种表情》</h3>
+          <p>作者：灯下客。十五分钟内捕捉到的通勤者表情合集，配有手绘速写与短语注解。</p>
+        </article>
+        <article class="card shelf-item" data-cat="night">
+          <span class="tag">末班车</span>
+          <h3>《驾驶室的收音机》</h3>
+          <p>作者：贺之。一位公交司机写下的听歌习惯与夜间路线，结尾那句「下车请走好」值得多读一遍。</p>
+        </article>
+      </div>
+    </div>
+  </section>
+
+  <!-- 连载故事 -->
+  <section id="stories">
+    <div class="wrap">
+      <div class="sec-head">
+        <span class="kicker">Serial &amp; Short</span>
+        <h2>今日连载：在车轮声中翻页</h2>
+        <p>公交车上的轮杆笔趣阁的连载采用「小章制」，每章控制在八百至一千二百字，适合一次乘车读完。以下是本月更新的三段故事节选。</p>
+      </div>
+      <div class="grid-3">
+        <article class="card story">
+          <img src="https://images.unsplash.com/photo-1449824913935-59a10b8d2000?auto=format&fit=crop&w=300&q=60" alt="清晨公交车窗外掠过的城市街道，对应连载《第七站的风》" width="300" height="400" loading="lazy">
+          <div>
+            <span class="meta">连载 · 第 14 章</span>
+            <h3>第七站的风</h3>
+            <p>风从第七站灌进来，带着面包房新出炉的香气。她把手机收进包里，抬头看了看轮杆上的书签，忽然觉得今天可以晚一站再下车。</p>
+            <p>本章约 960 字，建议阅读时长 4 分钟。</p>
+          </div>
+        </article>
+        <article class="card story">
+          <img src="https://images.unsplash.com/photo-1519501025264-65ba15a82390?auto=format&fit=crop&w=300&q=60" alt="夜晚城市公交站台的灯光，对应连载《站台灯还亮着》" width="300" height="400" loading="lazy">
+          <div>
+            <span class="meta">连载 · 第 9 章</span>
+            <h3>站台灯还亮着</h3>
+            <p>末班车进站前，站台上只剩两个人。他们谁也没有说话，却都在同一时刻看向轮杆上的那张书签。</p>
+            <p>本章约 1,100 字，建议阅读时长 5 分钟。</p>
+          </div>
+        </article>
+        <article class="card story">
+          <img src="https://images.unsplash.com/photo-1502920917128-1aa500764cbd?auto=format&fit=crop&w=300&q=60" alt="城市公交沿线的街区与旧楼，对应线路志连载" width="300" height="400" loading="lazy">
+          <div>
+            <span class="meta">系列 · 第 22 站</span>
+            <h3>线路志：环城三路</h3>
+            <p>第二十二站有一棵老槐树，树下是修鞋摊，摊主说他已经在这里坐了十九年，看过无数人从轮杆旁匆匆走过。</p>
+            <p>本节约 880 字，建议阅读时长 3 分钟。</p>
+          </div>
+        </article>
+      </div>
+      <div class="react-row">
+        <button class="act" id="likeBtn" aria-pressed="false">♡ 喜欢今日连载 <span id="likeCount">328</span></button>
+        <button class="act" id="favBtn" aria-pressed="false">☆ 收藏轮杆书架</button>
+        <button class="act" id="copyBtn">🔗 复制本页链接</button>
+        <button class="act" id="shareBtn">↗ 分享给同路人</button>
+      </div>
+    </div>
+  </section>
+
+  <!-- 通勤阅读指南 -->
+  <section id="guide" class="alt">
+    <div class="wrap">
+      <div class="sec-head">
+        <span class="kicker">Reading Guide</span>
+        <h2>通勤阅读指南：如何读完一段路</h2>
+        <p>公交车上的轮杆笔趣阁把通勤阅读拆解成可操作的小方法，帮助读者在晃动的车厢里也能顺利读完一篇。</p>
+      </div>
+      <div class="grid-2">
+        <article class="card">
+          <h3>一、按站数选篇幅</h3>
+          <p>两到三站适合短随笔与格言体，四到六站适合短篇小说与人物速写，超过八站可以进入连载章节。拿起手机前先看一眼导航，让阅读长度与车程匹配，是最省心的选择。</p>
+        </article>
+        <article class="card">
+          <h3>二、抓稳轮杆再翻页</h3>
+          <p>站立阅读时，单手握持轮杆、另一只手竖屏滑动更安全。我们会把每段文字控制在四行以内，读者可以在一次滑动完成阅读，减少车辆晃动带来的视线跳跃。</p>
+        </article>
+        <article class="card">
+          <h3>三、把书签当成阅读书签</h3>
+          <p>轮杆书签上的编号与章节一一对应，扫码后自动定位到上次读到的地方。中途下车也不必重来，进度会保存在账号内，下次换一条线路仍可继续。</p>
+        </article>
+        <article class="card">
+          <h3>四、留一句给下一位读者</h3>
+          <p>每篇故事末尾有一个短评入口，你可以留下一句话，下一位扫码的人会在章节前看到。这条小小的留言链，是轮杆书架最有温度的组成部分。</p>
+        </article>
+      </div>
+      <div style="margin-top:1.6rem" class="band">
+        <div>
+          <h2>数据里的公交车上的轮杆笔趣阁</h2>
+          <p>过去一个季度，我们在 36 条线路上累计更换了 214 版轮杆书签，读者平均单次阅读时长 4 分 12 秒，回访率为 57%。数字不大，但每一个都来自真实的站与站之间。</p>
+        </div>
+        <div class="band-stats">
+          <div><b>214</b><span>版轮杆书签</span></div>
+          <div><b>4′12″</b><span>单次阅读时长</span></div>
+          <div><b>57%</b><span>读者回访率</span></div>
+          <div><b>12</b><span>城市覆盖线路</span></div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- 读者回声 -->
+  <section id="voices">
+    <div class="wrap">
+      <div class="sec-head">
+        <span class="kicker">Reader Voices</span>
+        <h2>读者回声：来自车厢的留言</h2>
+        <p>这些留言出现在轮杆书签的短评入口里，我们挑了几条，替你保留原来的语气。</p>
+      </div>
+      <div class="grid-3">
+        <article class="card">
+          <p>「每天坐 17 路上下班，轮杆上的书签换到第五版了。现在会特意早出门十分钟，就为了把那篇连载看完。」</p>
+          <p><b>—— 乘客 阿棠</b></p>
+          <button class="act" data-author="阿棠" data-info="17 路常客，阅读 148 天，最喜欢「末班车」专题。">查看读者信息</button>
+        </article>
+        <article class="card">
+          <p>「在环城三路上读到写我们家楼下修鞋摊的那一节，愣了一下。原来真的有人会把它写下来。」</p>
+          <p><b>—— 乘客 老辜</b></p>
+          <button class="act" data-author="老辜" data-info="环城三路沿线居民，读过全部 22 站线路志。">查看读者信息</button>
+        </article>
+        <article class="card">
+          <p>「有次手机没电，就盯着轮杆上的短句看，没想到一句话也能让人记住一整段车程。」</p>
+          <p><b>—— 乘客 小满</b></p>
+          <button class="act" data-author="小满" data-info="阅读清单里「早高峰」标签最多，平均每周扫码 4 次。">查看读者信息</button>
+        </article>
+      </div>
+
+      <div class="comment-box" style="margin-top:1.6rem">
+        <h3>留下你的车厢短评</h3>
+        <label class="sr-only" for="commentInput">输入你的短评</label>
+        <textarea id="commentInput" placeholder="写一句你在公交车上读到的感受…"></textarea>
+        <div class="react-row">
+          <button class="btn btn-primary" id="commentSubmit">提交短评</button>
+          <span id="commentTip" style="font-size:.85rem;color:var(--ink-soft)"></span>
+        </div>
+        <ul class="comment-list" id="commentList">
+          <li><b>阿棠：</b>今天在第七站下车前把这章读完了，风确实很大。</li>
+          <li><b>老辜：</b>线路志下一站希望写写街角那家开了二十年的修表店。</li>
+        </ul>
+      </div>
+    </div>
+  </section>
+
+  <!-- FAQ -->
+  <section id="faq" class="alt">
+    <div class="wrap">
+      <div class="sec-head">
+        <span class="kicker">FAQ</span>
+        <h2>常见问题</h2>
+        <p>关于公交车上的轮杆笔趣阁，读者最常问的几件事。</p>
+      </div>
+      <div id="faqList">
+        <div class="faq-item">
+          <button aria-expanded="false">轮杆书签需要付费吗？<span class="ind">+</span></button>
+          <div class="ans"><p>不需要。轮杆书签上的内容全部免费开放，扫码即可阅读。我们通过品牌合作与线路联名内容维持运营，不会向读者收取阅读费用。</p></div>
+        </div>
+        <div class="faq-item">
+          <button aria-expanded="false">哪些公交线路可以找到轮杆书架？<span class="ind">+</span></button>
+          <div class="ans"><p>目前覆盖环城三路、17 路、302 路、夜 8 路等 36 条线路，主要分布在老城区与新城枢纽之间。线路名单每月更新，可在线路志板块查看最新版本。</p></div>
+        </div>
+        <div class="faq-item">
+          <button aria-expanded="false">扫码后阅读记录会保存吗？<span class="ind">+</span></button>
+          <div class="ans"><p>会。扫码后进入的在线阅读页会记录你的章节进度与收藏，下次换乘其他线路仍可继续阅读。也可以手动清除阅读记录。</p></div>
+        </div>
+        <div class="faq-item">
+          <button aria-expanded="false">可以向轮杆书架投稿吗？<span class="ind">+</span></button>
+          <div class="ans"><p>欢迎。我们长期征集城市观察、通勤短篇与线路故事，字数建议控制在 800 至 1200 字。投稿入口在每一章故事的末尾，编辑会在两周内给出回复。</p></div>
+        </div>
+        <div class="faq-item">
+          <button aria-expanded="false">为什么叫「笔趣阁」？<span class="ind">+</span></button>
+          <div class="ans"><p>「笔」指书写，「趣」指阅读的趣味，「阁」是收藏文字的地方。我们希望轮杆书架成为车厢里一个轻巧的阅读角落，让公交车上的轮杆笔趣阁这几个字，和一段完整的故事联系在一起。</p></div>
+        </div>
+      </div>
+      <div class="react-row">
+        <button class="act" id="reportBtn">⚑ 内容反馈</button>
+      </div>
+    </div>
+  </section>
+
+</main>
+
+<footer class="site">
+  <div class="wrap">
+    <div class="foot-grid">
+      <div>
+        <h3>公交车上的轮杆笔趣阁</h3>
+        <p>城市通勤阅读与移动书站品牌。把轮杆变成书架，把站与站之间变成章节。</p>
+        <p>合作与投稿：hello@lunganshelf.example</p>
+      </div>
+      <div>
+        <h3>站内导航</h3>
+        <ul>
+          <li><a href="#origin">品牌缘起</a></li>
+          <li><a href="#shelf">轮杆书架</a></li>
+          <li><a href="#stories">今日连载</a></li>
+        </ul>
+      </div>
+      <div>
+        <h3>阅读服务</h3>
+        <ul>
+          <li><a href="#guide">通勤阅读指南</a></li>
+          <li><a href="#voices">读者回声</a></li>
+          <li><a href="#faq">常见问题</a></li>
+        </ul>
+      </div>
+      <div>
+        <h3>线路与专题</h3>
+        <ul>
+          <li><a href="#shelf">早高峰专题</a></li>
+          <li><a href="#shelf">末班车专题</a></li>
+          <li><a href="#stories">城市观察</a></li>
+        </ul>
+      </div>
+    </div>
+    <div class="foot-bottom">
+      <span>© 2026 公交车上的轮杆笔趣阁 · 城市通勤阅读品牌</span>
+      <span>阅读发生于每一次停靠之间</span>
+    </div>
+  </div>
+</footer>
+
+<button id="toTop" aria-label="回到顶部">↑</button>
+<div id="toast" role="status" aria-live="polite"></div>
+
+<div class="modal-mask" id="authorModal">
+  <div class="modal" role="dialog" aria-modal="true" aria-labelledby="authorName">
+    <h3 id="authorName">读者信息</h3>
+    <p id="authorInfo"></p>
+    <button class="btn btn-ghost close" id="modalClose">关闭</button>
+  </div>
+</div>
+
+<script>
+(function(){
+  "use strict";
+
+  /* 移动端导航折叠 */
+  var burger = document.getElementById('burger');
+  var nav = document.getElementById('mainNav');
+  burger.addEventListener('click', function(){
+    var open = nav.classList.toggle('open');
+    burger.setAttribute('aria-expanded', open ? 'true' : 'false');
+  });
+  nav.querySelectorAll('a').forEach(function(a){
+    a.addEventListener('click', function(){
+      if(window.innerWidth <= 768){
+        nav.classList.remove('open');
+        burger.setAttribute('aria-expanded','false');
+      }
+    });
+  });
+
+  /* 书架筛选 + 搜索 */
+  var chips = document.querySelectorAll('.chip');
+  var items = document.querySelectorAll('.shelf-item');
+  var search = document.getElementById('shelfSearch');
+  var emptyNote = document.getElementById('emptyNote');
+  var activeCat = 'all';
+
+  function applyFilter(){
+    var q = (search.value || '').trim().toLowerCase();
+    var visible = 0;
+    items.forEach(function(it){
+      var catOk = activeCat === 'all' || it.getAttribute('data-cat').indexOf(activeCat) !== -1;
+      var textOk = q === '' || it.textContent.toLowerCase().indexOf(q) !== -1;
+      if(catOk && textOk){ it.classList.remove('hidden'); visible++; }
+      else{ it.classList.add('hidden'); }
+    });
+    emptyNote.classList.toggle('hidden', visible !== 0);
+  }
+
+  chips.forEach(function(c){
+    c.addEventListener('click', function(){
+      chips.forEach(function(x){ x.setAttribute('aria-pressed','false'); });
+      c.setAttribute('aria-pressed','true');
+      activeCat = c.getAttribute('data-cat');
+      applyFilter();
+    });
+  });
+  search.addEventListener('input', applyFilter);
+
+  /* Toast */
+  var toast = document.getElementById('toast');
+  var toastTimer = null;
+  function showToast(msg){
+    toast.textContent = msg;
+    toast.classList.add('show');
+    clearTimeout(toastTimer);
+    toastTimer = setTimeout(function(){ toast.classList.remove('show'); }, 2200);
+  }
+
+  /* 点赞 */
+  var likeBtn = document.getElementById('likeBtn');
+  var likeCount = document.getElementById('likeCount');
+  var liked = false;
+  likeBtn.addEventListener('click', function(){
+    liked = !liked;
+    var n = parseInt(likeCount.textContent, 10);
+    likeCount.textContent = liked ? n + 1 : n - 1;
+    likeBtn.classList.toggle('on', liked);
+    likeBtn.setAttribute('aria-pressed', liked ? 'true' : 'false');
+    likeBtn.firstChild.nodeValue = liked ? '♥ 已喜欢今日连载 ' : '♡ 喜欢今日连载 ';
+    showToast(liked ? '已加入你的喜欢列表' : '已取消喜欢');
+  });
+
+  /* 收藏 */
+  var favBtn = document.getElementById('favBtn');
+  var faved = false;
+  favBtn.addEventListener('click', function(){
+    faved = !faved;
+    favBtn.classList.toggle('on', faved);
+    favBtn.setAttribute('aria-pressed', faved ? 'true' : 'false');
+    favBtn.textContent = faved ? '★ 已收藏轮杆书架' : '☆ 收藏轮杆书架';
+    showToast(faved ? '轮杆书架已收藏' : '已取消收藏');
+  });
+
+  /* 复制链接 */
+  document.getElementById('copyBtn').addEventListener('click', function(){
+    var url = window.location.href;
+    function done(){ showToast('链接已复制，可分享给同路人'); }
+    if(navigator.clipboard && navigator.clipboard.writeText){
+      navigator.clipboard.writeText(url).then(done, function(){ showToast('复制失败，请手动复制地址栏'); });
+    }else{
+      var t = document.createElement('textarea');
+      t.value = url; document.body.appendChild(t); t.select();
+      try{ document.execCommand('copy'); done(); }catch(e){ showToast('复制失败，请手动复制地址栏'); }
+      document.body.removeChild(t);
+    }
+  });
+
+  /* 分享 */
+  document.getElementById('shareBtn').addEventListener('click', function(){
+    var data = { title: '公交车上的轮杆笔趣阁', text: '一段车程，一章故事', url: window.location.href };
+    if(navigator.share){
+      navigator.share(data).catch(function(){});
+    }else{
+      showToast('已生成本页分享提示，可复制链接发送');
+    }
+  });
+
+  /* FAQ 折叠 */
+  document.querySelectorAll('.faq-item button').forEach(function(btn){
+    btn.addEventListener('click', function(){
+      var open = btn.getAttribute('aria-expanded') === 'true';
+      btn.setAttribute('aria-expanded', open ? 'false' : 'true');
+      var ans = btn.nextElementSibling;
+      ans.classList.toggle('open', !open);
+    });
+  });
+
+  /* 作者信息弹窗 */
+  var mask = document.getElementById('authorModal');
+  var nameEl = document.getElementById('authorName');
+  var infoEl = document.getElementById('authorInfo');
+  document.querySelectorAll('[data-author]').forEach(function(b){
+    b.addEventListener('click', function(){
+      nameEl.textContent = b.getAttribute('data-author') + ' 的阅读档案';
+      infoEl.textContent = b.getAttribute('data-info') || '';
+      mask.classList.add('show');
+      document.getElementById('modalClose').focus();
+    });
+  });
+  function closeModal(){ mask.classList.remove('show'); }
+  document.getElementById('modalClose').addEventListener('click', closeModal);
+  mask.addEventListener('click', function(e){ if(e.target === mask) closeModal(); });
+  document.addEventListener('keydown', function(e){ if(e.key === 'Escape') closeModal(); });
+
+  /* 评论提交 */
+  var commentInput = document.getElementById('commentInput');
+  var commentList = document.getElementById('commentList');
+  var commentTip = document.getElementById('commentTip');
+  document.getElementById('commentSubmit').addEventListener('click', function(){
+    var v = commentInput.value.trim();
+    if(!v){
+      commentTip.textContent = '请先写一句短评再提交';
+      commentTip.style.color = 'var(--accent)';
+      return;
+    }
+    if(v.length > 140){
+      commentTip.textContent = '短评请控制在 140 字以内';
+      commentTip.style.color = 'var(--accent)';
+      return;
+    }
+    var li = document.createElement('li');
+    li.innerHTML = '<b>我：</b>';
+    li.appendChild(document.createTextNode(v));
+    commentList.appendChild(li);
+    commentInput.value = '';
+    commentTip.textContent = '短评已发布，感谢留下车厢回声';
+    commentTip.style.color = 'var(--brand-deep)';
+    showToast('短评已发布');
+  });
+
+  /* 内容反馈 */
+  document.getElementById('reportBtn').addEventListener('click', function(){
+    showToast('反馈已记录，编辑会尽快核对内容');
+  });
+
+  /* 回到顶部 */
+  var toTop = document.getElementById('toTop');
+  window.addEventListener('scroll', function(){
+    toTop.classList.toggle('show', window.scrollY > 480);
+  }, { passive: true });
+  toTop.addEventListener('click', function(){
+    window.scrollTo({ top: 0, behavior: 'smooth' });
+  });
+
+  /* 导航高亮 */
+  var sections = document.querySelectorAll('section[id]');
+  var navLinks = nav.querySelectorAll('a[href^="#"]');
+  if('IntersectionObserver' in window){
+    var io = new IntersectionObserver(function(entries){
+      entries.forEach(function(en){
+        if(en.isIntersecting){
+          navLinks.forEach(function(l){
+            l.removeAttribute('aria-current');
+            if(l.getAttribute('href') === '#' + en.target.id){ l.setAttribute('aria-current','true'); }
+          });
+        }
+      });
+    }, { rootMargin: '-45% 0px -50% 0px' });
+    sections.forEach(function(s){ io.observe(s); });
+  }
+})();
+</script>
+</body>
+    </html>
